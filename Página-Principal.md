@@ -7,3 +7,5 @@ Referências de produtos: <br>
 [C6Bank Investimentos](https://www.c6bank.com.br/investimentos/) <br>
 [Santander Investimentos](https://www.santander.com.br/investimentos-para-voce) <br>
 [Inter Invest](https://interinvest.inter.co/) <br>
+
+**Gerente do Projeto: Henrique Costa <br>**
