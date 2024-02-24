@@ -1,12 +1,12 @@
 Justificativas:
 A empresa identificou uma necessidade de auxiliar a população no setor de investimentos com o objetivo de atender as necessidades de investimentos diversificadas e personalizadas da população.
 
-Objetivos SMART:
-Específico: Implementar um sistema que auxilia a população na administração de investimentos.
-Mensurável: Aumentar os ativos dos usuários em 10%.
-Alcançável: Criação de um sistema amigável.
-Relevante: Melhorar o conhecimento sobre investimentos dos usuários.
-Temporal: Implementar o sistema em 5 meses.
+Objetivos SMART:<br>
+Específico: Implementar um sistema que auxilia a população na administração de investimentos.<br>
+Mensurável: Aumentar os ativos dos usuários em 10%.<br>
+Alcançável: Criação de um sistema amigável.<br>
+Relevante: Melhorar o conhecimento sobre investimentos dos usuários.<br>
+Temporal: Implementar o sistema em 5 meses.<br>
 
 Benefícios:
 - Diversidade de ativos financeiros.
