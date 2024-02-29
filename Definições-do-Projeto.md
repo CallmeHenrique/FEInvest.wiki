@@ -1,5 +1,6 @@
-Área de domínio: Investimentos. <br>
-Propósito: Auxílio no investimento. <br>
+**Área de domínio:** Investimentos. <br>
+**Propósito:** Auxílio no investimento. <br>
+**Justificativa:**
 De acordo com uma pesquisa realizada sobre investimento pela Veja, o motivo apontado pela maioria das pessoas, cerca de 40,5%, sobre a falta de habito de investir é por causa da falta de recursos. <br>
 O segundo motivo mais apontado seria o desinteresse pelo risco, contemplando cerca de 33,3% das respostas, seguindo com 17,1% das respostas sendo a falta de conhecimento sobre o processo. <br>
 O objetivo do FEInvest é de criar um serviço que auxilia as pessoas a encontrarem investimentos que se adequem às suas expectativas, com menos riscos e mais rentabilidades. <br>
