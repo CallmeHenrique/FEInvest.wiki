@@ -1,10 +1,12 @@
 **Área de domínio:** Investimentos. <br>
-**Propósito:** Auxílio no investimento. <br>
+**Propósito:** Auxílio no investimento de recursos financeiros. <br>
 **Justificativa:**
 De acordo com uma pesquisa realizada sobre investimento pela Veja, o motivo apontado pela maioria das pessoas, cerca de 40,5%, sobre a falta de habito de investir é por causa da falta de recursos. <br>
 O segundo motivo mais apontado seria o desinteresse pelo risco, contemplando cerca de 33,3% das respostas, seguindo com 17,1% das respostas sendo a falta de conhecimento sobre o processo. <br>
 O objetivo do FEInvest é de criar um serviço que auxilia as pessoas a encontrarem investimentos que se adequem às suas expectativas, com menos riscos e mais rentabilidades. <br>
 Fonte: [Pesquisa mostra o que trava 71% dos brasileiros na hora de investir](https://veja.abril.com.br/coluna/radar/pesquisa-mostra-o-que-trava-71-dos-brasileiros-na-hora-de-investir)
+<br>
+**Referências de aplicativos:**<br>
 [Nu Invest](https://www.nuinvest.com.br/) <br>
 [Bradesco Investimentos](https://banco.bradesco/html/exclusive/produtos-servicos/investimentos/index.shtm) <br>
 [C6Bank Investimentos](https://www.c6bank.com.br/investimentos/) <br>
