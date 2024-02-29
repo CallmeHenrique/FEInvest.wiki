@@ -11,7 +11,7 @@ Fonte: <a href="https://veja.abril.com.br/coluna/radar/pesquisa-mostra-o-que-tra
 <p>
 <b>Referências de aplicativos:</b><br>
 <a href="https://www.nuinvest.com.br/">Nu Invest</a><br>
-<a href="https://banco.bradesco/html/exclusive/produtos-servicos/investimentos/index.shtm">Bradesco Investimentos</a><br> - API de Consulta de Saldo
+<a href="https://banco.bradesco/html/exclusive/produtos-servicos/investimentos/index.shtm">Bradesco Investimentos</a><br>
 <a href="https://www.c6bank.com.br/investimentos/">C6Bank Investimentos</a><br>
 <a href="https://www.santander.com.br/investimentos-para-voce">Santander Investimentos</a><br>
 <a href="https://interinvest.inter.co/">Inter Invest</a><br>
