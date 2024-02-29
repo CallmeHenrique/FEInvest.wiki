@@ -1,4 +1,4 @@
-**Área de domínio:** Investimentos. <br>
+# Área de domínio - Investimentos
 <p> <b>Propósito:</b> Auxílio no investimento de recursos financeiros. <br></p>
 <p>
 <b>Justificativa:</b>
@@ -8,13 +8,17 @@ O objetivo do FEInvest é de criar um serviço que auxilia as pessoas a encontra
 Fonte: <a href="https://veja.abril.com.br/coluna/radar/pesquisa-mostra-o-que-trava-71-dos-brasileiros-na-hora-de-investir">Pesquisa mostra o que trava 71% dos brasileiros na hora de investir</a>
 <br>
 </p>
+
+# Nível de Reuso de Componentes
 <p>
-<b>Referências de aplicativos:</b><br>
-<a href="https://www.nuinvest.com.br/">Nu Invest</a><br>
-<a href="https://banco.bradesco/html/exclusive/produtos-servicos/investimentos/index.shtm">Bradesco Investimentos</a><br>
-<a href="https://www.c6bank.com.br/investimentos/">C6Bank Investimentos</a><br>
-<a href="https://www.santander.com.br/investimentos-para-voce">Santander Investimentos</a><br>
-<a href="https://interinvest.inter.co/">Inter Invest</a><br>
+Fontes das APIs que podem ser utilizadas: <br>
+<a href="https://brapi.dev/docs">brapi</a> - APIs de busca de cotações e criptomoedas <br>
+<a href="https://console.hgbrasil.com/documentation/finance">HG Brasil</a> - APIs de dados financeiros e busca de índices
 </p>
+
+# Técnicas de Reuso - Linha de Produto de Software
+
+<p>
+O nosso projeto visa utilizar Linha de Produto de Software como técnica, pois o objetivo é atingir grandes quantidade de clientes um aplicativo que atenda as suas necessidade, por exemplo, clientes que buscam investir só em criptomoeda, ou clientes que buscam investir em várias bolsas de valores e entre outras necessidades.
 
 **Gerente do Projeto: Henrique Costa <br>**
