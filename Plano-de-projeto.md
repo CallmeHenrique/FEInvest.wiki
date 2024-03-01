@@ -1,63 +1,63 @@
-Justificativas:
-A empresa identificou uma necessidade de auxiliar a população no setor de investimentos com o objetivo de atender as necessidades de investimentos diversificadas e personalizadas da população.
+# Justificativas
+A empresa identificou através de pesquisas (vide Definições de Projeto) uma necessidade de auxiliar a população no setor de investimentos com o objetivo de atender as necessidades de investimentos diversificadas e personalizadas da população.
 
-Objetivos SMART:<br>
+# Objetivos SMART
 Específico: Implementar um sistema que auxilia a população na administração de investimentos.<br>
 Mensurável: Aumentar os ativos dos usuários em 10%.<br>
 Alcançável: Criação de um sistema amigável.<br>
 Relevante: Melhorar o conhecimento sobre investimentos dos usuários.<br>
 Temporal: Implementar o sistema em 5 meses.<br>
 
-Benefícios:
+# Benefícios
 - Diversidade de ativos financeiros.
 - Maior conhecimento das aplicações.
 - Presença impactante no setor de investimentos.
 - Baixo/Médio retorno financeiro.
 
-Produto:
+# Produto
 Sistema de consultoria e administração de investimentos financeiros.
 
-Requisitos:
+# Requisitos
 - Licenças e autorizações governamentais para atuar como consultor financeiro.
 - Conhecimentos em tecnologia de sistemas financeiros.
 
-Stakeholders:
+# Stakeholders
 - Gestores.
 - Equipe de TI.
 - Consultores financeiros.
 - Investidores.
 - Usuário.
 
-Equipe:
+# Equipe
 - Gerente de Projeto.
 - Especialista de TI.
 - Consultor financeiro.
 
-Premissas:
+# Premissas
 - Estar regulamentado com o governo para atuar como consultor financeiro.
 - Ter alto retorno de pessoas que utilizam a plataforma.
-- Aumento na consciencia de investimento do usuário.
+- Aumentar a consciencia de investimento do usuário.
 
-Restrições:
+# Restrições
 - Alta competitividade no setor financeiro.
 - Prazo para regularização com o governo.
 
-Grupo de Entrega:
+# Grupo de Entrega
 - Gestor.
 - Equipe TI.
 - Equipe Financeira.
 
-Risco:
+# Risco
 - Volatilidade do mercado financeiro.
 - Prejuizo no capital do usuário.
 
-Linha do tempo:
+# Linha do tempo
 - Planejamento e preparação (4 semanas)
 - Desenvolvimento do sistema (5 semanas)
 - Monitoramento (1 semana)
 - Avaliação de qualidade (2 semanas)
 
-Custos:
+# Custos
 - Regularização: R$ 5.000,00
 - Contratação: R$ 30.000,00
 - Desenvolvimento: R$ 100.000,00
