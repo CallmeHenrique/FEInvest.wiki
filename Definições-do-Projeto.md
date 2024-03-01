@@ -19,6 +19,6 @@ Fontes das APIs que podem ser utilizadas: <br>
 # Técnicas de Reuso - Linha de Produto de Software
 
 <p>
-O nosso projeto visa utilizar Linha de Produto de Software como técnica, pois o objetivo é atingir grandes quantidade de clientes um aplicativo que atenda as suas necessidade, por exemplo, clientes que buscam investir só em criptomoeda, ou clientes que buscam investir em várias bolsas de valores e entre outras necessidades.
+O nosso projeto visa utilizar Linha de Produto de Software como técnica, pois o objetivo é atingir grandes quantidade de clientes com um aplicativo que atenda as suas necessidade, por exemplo, clientes que buscam investir só em criptomoeda, ou clientes que buscam investir em várias bolsas de valores e entre outras necessidades.
 
 **Gerente do Projeto: Henrique Costa <br>**
