@@ -4,3 +4,4 @@
    * [Análise de negócio](https://github.com/CallmeHenrique/FEInvest/wiki/An%C3%A1lise-de-Neg%C3%B3cio) 📝
 2. **Documentos**
    * [Processos](https://github.com/CallmeHenrique/FEInvest/wiki/Processos) ⚙️
+   * [Controle de Alterações e Versão ](https://github.com/CallmeHenrique/FEInvest/wiki/Controle-de-Altera%C3%A7%C3%B5es-e-Versionamento) 📜
