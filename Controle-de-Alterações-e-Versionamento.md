@@ -6,7 +6,7 @@
 - Criação da página Home e inclusão da imagem "Página Principal Logo.png" - 19:00:00 - (Versão 1) - Henrique Costa
 
 **Dia 09/03/2024:**
-- Alteração para inclusão de resumo e integrantes - 12:00:00 - (Versão 1.1) - Pedro H. L. B. Barbieri
+- Alteração para inclusão de resumo e integrantes - 12:00:00 - (Versão 1.1) - Pedro H. B. L. Barbieri
 
 ***
 2. Definições do Projeto
