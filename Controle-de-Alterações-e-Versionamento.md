@@ -37,3 +37,6 @@
 
 **Dia 09/03/2024:**
 - Adição da imagem "Análise do Negócio.png" - 12:00:00 - (Versão 1) - Henrique Costa
+
+**Dia 14/03/2024:**
+- Adição da imagem "To-Be.drawio.png" - 20:36:00 - (Versão 1) - Aline Stolai 
