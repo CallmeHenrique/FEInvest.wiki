@@ -42,7 +42,7 @@
 - Adição da imagem "To-Be.drawio.png" - 20:36:00 - (Versão 1) - Aline Stolai 
 
 **Dia 16/03/2024:**
-- Adição da imagem "Caso de Uso.png" - 12:13:00 - (Versão 1) - Pedro H. B. L. Barbieri
+- Adição da imagem "Caso de Uso.png" - 12:13:00 - (Versão 1) -  Aline Stolai 
 
 ***
 6. Modelo
