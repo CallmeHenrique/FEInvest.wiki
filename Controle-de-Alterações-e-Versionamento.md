@@ -40,3 +40,12 @@
 
 **Dia 14/03/2024:**
 - Adição da imagem "To-Be.drawio.png" - 20:36:00 - (Versão 1) - Aline Stolai 
+
+**Dia 16/03/2024:**
+- Adição da imagem "Caso de Uso.png" - 12:13:00 - (Versão 1) - Pedro H. B. L. Barbieri
+
+***
+6. Modelo
+
+**Dia 16/03/2024:**
+- Criação da página "Modelo" - 12:15:00 - (Versão 1) - Pedro H. B. L. Barbieri
