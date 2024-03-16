@@ -16,9 +16,9 @@
 ### Usabilidade:
 * O design do sistema será responsivo e inclusivo, proporcionando uma excelente experiência do usuário (UX) e considerando a acessibilidade para pessoas com deficiência.
 
-### Integridade de dados
+### Integridade de dados:
 * Todas as transações e operações efetuadas no sistema serão registradas em um log, permitindo a rastreabilidade e a verificação da integração dos dados a qualquer momento.
-* Será implementado um backup e recuperação robusta periódica dos dados afim de proteger contra perda acidental ou desastres, garantindo uma preservação e integridade dos dados
+* Será implementado um backup e recuperação robusta periódica dos dados afim de proteger contra perda acidental ou desastres, garantindo uma preservação e integridade dos dados.
 
 ### Disponibilidade:
 * O tempo de inatividade do sistema deve ser mínimo e, caso ocorra, todos os usuários serão imediatamente notificados para garantir a transparência e minimizar o impacto da interrupção no serviço.
