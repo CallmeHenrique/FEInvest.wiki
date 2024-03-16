@@ -1,0 +1,1 @@
+![Casos de uso](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/Caso%20de%20Uso.png)
