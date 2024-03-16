@@ -1,5 +1,3 @@
-## Requisitos Não Funcionais
-
 ### Segurança de acesso:
 * Apenas o usuário terá acesso aos seus dados sensíveis, senhas ou tokens de acesso não serão disponibilizados para ninguém.
 * Os dados sensíveis dos usuários serão criptografados para garantir sua segurança e privacidade.
