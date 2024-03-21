@@ -59,4 +59,59 @@ Sequência de atividades:
 
 `I. Criar registro de informações do usuário`
 
-Dados de saída: Registro com informações do usuário validadas
+Dados de saída: Registro com informações do usuário validadas.
+
+6. Solicitar Investimento
+
+Dados de entrada: Registro com informações do usuário validadas.
+
+Sequência de atividades:
+
+`I. Informar objetivos do investimento.`
+
+Dados de saída: Informações sobre o investimento.
+
+7. Gerar relatórios de possíveis investimentos
+
+Dados de entrada: Informações sobre o investimento.
+
+Sequência de atividades:
+
+`I. Gerar um relatório com as informações recebidas.`<br>
+`II. Pesquisar portifólios com as informações.`<br>
+`III. Avaliar portifólios que se adequam ao investidor.`<br>
+`IV. Gerar Lista de Investimentos organizada baseada nos dados dos portifólios.`<br>
+
+Dados de saída: Lista de possíveis investimentos.
+
+8. Escolher como investir
+
+Dados de entrada: Lista de possíveis investimentos.
+
+Sequência de atividades:
+
+`I. Escolher qual ativo investir.`<br>
+`II. Determinar tempo de investimento.`<br>
+`III. Escolher método de investimento.`<br>
+
+Dados de saída: Informações de como investir no ativo.
+
+9. Investir patrimônio do cliente
+
+Dados de entrada: Informações de como investir no ativo.
+
+Sequência de atividades:
+
+`I. Fazer o investimento com os parâmetros fornecidos pelo usuário.`<br>
+
+Dados de saída: Comprovante de investimento.
+
+10. Retornar resultado do investimento
+
+Dados de entrada: Retorno do investimento.
+
+Sequência de atividades:
+
+`I. Gerar relatório com o resultado do investimento.`<br>
+
+Dados de saída: Relatório do investimento.
