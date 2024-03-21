@@ -20,16 +20,6 @@
  <th>Pós-Condições</th>
  <td>Os registros do investidor estará validado ou ele terá suas informações armazendadas</td>
 </tr>
-
-<tr>
- <th>Ponto de Inclusão</th>
- <td>N/A</td>
-</tr>
-
-<tr>
- <th>Ponto de Extensão</th>
- <td>N/A</td>
-</tr>
 </table>
 
 ### Fluxo principal
@@ -67,16 +57,6 @@
  <th>Pós-Condições</th>
  <td>O ator terá as informações sobre os possíveis investimentos</td>
 </tr>
-
-<tr>
- <th>Ponto de Inclusão</th>
- <td>N/A</td>
-</tr>
-
-<tr>
- <th>Ponto de Extensão</th>
- <td>N/A</td>
-</tr>
 </table>
 
 ### Fluxo principal
@@ -106,16 +86,6 @@
 <tr>
  <th>Pós-Condições</th>
  <td>O investidor terá investido nos ativos escolhidos</td>
-</tr>
-
-<tr>
- <th>Ponto de Inclusão</th>
- <td>N/A</td>
-</tr>
-
-<tr>
- <th>Ponto de Extensão</th>
- <td>N/A</td>
 </tr>
 </table>
 
@@ -147,16 +117,6 @@
 <tr>
  <th>Pós-Condições</th>
  <td>O investidor terá informações sobre o retorno</td>
-</tr>
-
-<tr>
- <th>Ponto de Inclusão</th>
- <td>N/A</td>
-</tr>
-
-<tr>
- <th>Ponto de Extensão</th>
- <td>N/A</td>
 </tr>
 </table>
 
