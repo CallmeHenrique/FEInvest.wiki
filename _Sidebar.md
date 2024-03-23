@@ -2,6 +2,7 @@
 1. **Negócio**
    * [Definições do Projeto](https://github.com/CallmeHenrique/FEInvest/wiki/Defini%C3%A7%C3%B5es-do-Projeto) ✏️
    * [Análise de negócio](https://github.com/CallmeHenrique/FEInvest/wiki/An%C3%A1lise-de-Neg%C3%B3cio) 📝
+   * [Backlog do Produto](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Escopo)🧾
 2. **Documentos**
    * **Processos**⚙️
       1. [Processos As Is](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-As-Is) ⏪
