@@ -1,4 +1,4 @@
-## História de Usuário
+## Histórias de Usuário
 
 * H1. Como investidor, eu posso identificar-se no sistema, para obter acesso as funcionalidades do sistema .
 * H2. Como investidor, eu posso escolher o investimento de ativos, para decidir em qual tipo de ativo vou investir meu patrimônio.
@@ -49,12 +49,14 @@ H8.
 ## Backlog do Produto
 
 Backlog do Produto:
-* ID   Funcionalidade
-* H1   Identificar-se
-* H2   Escolher investimento
-* H3   Definir características do investimento
-* H4   Confirmar investimento
-* H5   Consultar investimento
-* H6   Selecionar investimento
-* H7   Exibir ativo
-* H8   Consultar ativo
+
+| ID | Funcionalidade | Prioridade |
+| -- | -------------- | ---------- |
+| H1 | Identificação | Muito alta |
+| H2 | Escolher investimento | Média |
+| H3 | Definir características do investimento | Alta |
+| H4 | Confirmar investimento | Alta |
+| H5 | Consultar investimento | Média |
+| H6 | Selecionar investimento | Alta |
+| H7 | Exibir ativo | Média |
+| H8 | Consultar ativo | Baixa |
