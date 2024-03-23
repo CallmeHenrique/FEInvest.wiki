@@ -1,17 +1,38 @@
-## Histórias de Usuário
+# Histórias de Usuário
 
-* H1. Como investidor, eu posso identificar-se no sistema, para obter acesso as funcionalidades do sistema .
-* H2. Como investidor, eu posso escolher o investimento de ativos, para decidir em qual tipo de ativo vou investir meu patrimônio.
-* H3. Como investidor, eu posso definir as características do meu investimento, para definir o período, quantidade, ativo investido.
-* H4. Como investidor, eu posso confirmar meu investimento, para aprovar que o sistema faça o investimento dentro dos parâmetros escolhidos.
+### H1 - Identificação do usuário.
 
-* H5. Como investidor, eu posso consultar meus investimentos, para observar todo o histórico dos meus investimentos
-* H6. Como investidor, eu posso selecionar um dos meus investimentos, para obter um relatório sobre ele.
+* Como investidor, eu posso identificar-se no sistema, para obter acesso as funcionalidades do sistema.
 
-* H7. Como investidor, eu posso solicitar a exibição dos ativos cadastrados no sistema, para mostrar os possíveis ativos de consulta.
-* H8. Como investidor, eu posso consultar um ativo, para receber informações sobre o ativo que selecionei.
+### H2 - Escolha dos ativos.
 
-## Critérios de Aceite
+* Como investidor, eu posso escolher o investimento de ativos, para decidir em qual tipo de ativo vou investir meu patrimônio.
+
+### H3 - Definição das características.
+
+* Como investidor, eu posso definir as características do meu investimento, para definir o período, quantidade, ativo investido.
+
+### H4 - Confirmação do investimento.
+
+* Como investidor, eu posso confirmar meu investimento, para aprovar que o sistema faça o investimento dentro dos parâmetros escolhidos.
+
+### H5 - Consulta dos investimentos.
+
+* Como investidor, eu posso consultar meus investimentos, para observar todo o histórico dos meus investimentos
+
+### H6 - Seleção de investimentos.
+
+* Como investidor, eu posso selecionar um dos meus investimentos, para obter um relatório sobre ele.
+
+### H7 - Exibição de ativos.
+
+Como investidor, eu posso solicitar a exibição dos ativos cadastrados no sistema, para mostrar os possíveis ativos de consulta.
+
+### H8 - Consulta de ativos.
+
+* Como investidor, eu posso consultar um ativo, para receber informações sobre o ativo que selecionei.
+
+# Critérios de Aceite
 H1.
 - O investidor não pode acessar as funcionalidades do sistema se não tiver suas informações nos registros do sistema.
 - O sistema encontrando o registro do investidor, o sistema deve exibir as funcionalidades.
@@ -46,7 +67,7 @@ H8.
 - O investidor selecionando o ativo, o sistema deve exibir um relatório com os ativos.
 
 
-## Backlog do Produto
+# Backlog do Produto
 
 Backlog do Produto:
 
