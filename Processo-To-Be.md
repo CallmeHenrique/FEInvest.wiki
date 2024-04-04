@@ -1,4 +1,9 @@
-![To Be - Realizar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Realizar%20Investimento.png)
+# Acessar Sistema
+![Acessar Sistema](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Acessar%20Sistema.png)
+# Realizar Investimento
+![Realizar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Realizar%20Investimento.png)
+# Consultar Investimento
+![Consultar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Consultar%20Investimento.png)
 
 ## Pontos de melhorias do _As Is_ para _To Be_:
 1. Criar registros com informações dos investidores;
