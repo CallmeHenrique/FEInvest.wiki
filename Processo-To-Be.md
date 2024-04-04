@@ -5,12 +5,6 @@
 # Consultar Investimento
 ![Consultar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Consultar%20Investimento.png)
 
-## Pontos de melhorias do _As Is_ para _To Be_:
-1. Criar registros com informações dos investidores;
-2. Simplicar avaliação de alocações;
-3. Resumir portifólios;
-4. Administrar e acompanhar os investimentos.
-
 ## Tarefas do Modelo _To Be_
 1. Solicitar Consulta
 
