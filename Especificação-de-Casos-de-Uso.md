@@ -119,3 +119,37 @@
 4.1 Sistema não encontra investimentos do usuário.
 4.2 Sistema retorna para o usuário que não existe nenhum histórico de investimentos.
 ```
+
+# CSU004 - Consultar Ativos
+
+<table>
+<tr>
+ <th>Ator(es)</th>
+ <td>Usuário</td>
+</tr>
+
+<tr>
+ <th>Resumo</th>
+ <td>Relatar para o usuário os ativos disponíveis na empresa para investimento</td>
+</tr>
+
+<tr>
+ <th>Pré-Condições</th>
+ <td>Usuário precisa ter acesso ao sistema</td>
+</tr>
+
+<tr>
+ <th>Pós-Condições</th>
+ <td>Usuário terá um relatório com detalhes do ativo desejado</td>
+</tr>
+</table>
+
+### Fluxo principal
+```
+1. Usuário acessa sistema.
+2. Sistema exibe opções para o usuário.
+3. Usuário escolhe a opção consultar ativos.
+4. Sistema exibe os ativos.
+5. Usuário seleciona um ativo.
+6. Sistema exibe relatório sobre ativo escolhido.
+```
