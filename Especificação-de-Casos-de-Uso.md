@@ -1,128 +1,121 @@
-# CSU001 - Identificar usuário
+# CSU001 - Acessar Sistema
 
 <table>
 <tr>
  <th>Ator(es)</th>
- <td>FEInvest</td>
+ <td>Usuário</td>
 </tr>
 
 <tr>
  <th>Resumo</th>
- <td>Identificar se o usuário já está registrado</td>
+ <td>Liberar acesso ao sistema para usuário</td>
 </tr>
 
 <tr>
  <th>Pré-Condições</th>
- <td>FEInvest deve ter informações básicas sobre o investidor</td>
+ <td>Usuário precisa ter acesso ao aplicativo</td>
 </tr>
 
 <tr>
  <th>Pós-Condições</th>
- <td>Os registros do investidor estará validado ou ele terá suas informações armazendadas</td>
+ <td>Os registros do usuário estará armazenado na FEInvest</td>
 </tr>
 </table>
 
 ### Fluxo principal
 ```
-1. FEInvest recebe informações do investidor;
-2. Verifica se as informações estão nos registros;
-3. Retorna confirmação para o usuário de suas informações estão nos registros.
+1. Usuário acessa sistema.
+2. Sistema exibe campos de identificação do usuário.
+3. Usuário insere as informações de identificação.
+4. Sistema valida as informações e verifica se usuário já está cadastrado.
+5. Sistema libera acesso ao aplicativo.
 ```
 ### Fluxo alternativo
 ```
-2.1. Investidor não está registrado;
-2.2. FEInvest envia formulário para o investidor preencher com suas informações;
-2.3. Retorna confirmação para o usuário de suas informações foram armazenadas nos registros.
+4.1 Sistema não encontra registros do usuário.
+4.2 Sistema cadastra o usuário com as informações enviadas.
+4.3 Sistema libera acesso ao aplicativo.
 ```
 
-# CSU002 - Solicitar investimento
+# CSU002 - Realizar Investimento
 
 <table>
 <tr>
  <th>Ator(es)</th>
- <td>Investidor (Usuário)</td>
+ <td>Usuário</td>
 </tr>
 
 <tr>
  <th>Resumo</th>
- <td>Solicitar para o FEInvest uma lista de investimentos </td>
+ <td>Usuário ter um investimento em determinado ativo</td>
 </tr>
 
 <tr>
  <th>Pré-Condições</th>
- <td>Estar registrado no FEInvest</td>
+ <td>Usuário precisa estar registrado no sistema</td>
 </tr>
 
 <tr>
  <th>Pós-Condições</th>
- <td>O ator terá as informações sobre os possíveis investimentos</td>
+ <td>Usuário terá um investimento em determinado ativo</td>
 </tr>
 </table>
 
 ### Fluxo principal
 ```
-1. Investidor informa objetivos do investimento;
-2. FEInvest recebe informações e retorna com lista de possíveis investimentos;
+1. Usuário acessa sistema.
+2. Sistema exibe opções para o usuário.
+3. Usuário escolhe a opção de tipo de investimento.
+4. Sistema exibe opções de solicitação.
+5. Usuário escolhe o tipo de investimento.
+6. Sistema gera relatório com os investimentos do tipo selecionado.
+7. Usuário escolher como investir, quanto tempo, onde investir.
+8. Sistema exibe opção de confirmar investimento.
+9. Usuário confirma investimento.
+10. Sistema faz o investimento no ativo e envia comprovante para o usuário.
+```
+### Fluxo alternativo
+```
+9.1 Usuário rejeita o investimento.
+9.2 Sistema cancela o investimento.
+9.3 Sistema retorna mensagem de cancelamento do investimento.
 ```
 
-# CSU003 - Criar investimento
+# CSU003 - Consultar Investimento
 
 <table>
 <tr>
  <th>Ator(es)</th>
- <td>FEInvest</td>
+ <td>Usuário</td>
 </tr>
 
 <tr>
  <th>Resumo</th>
- <td>Fazer investimento nos ativos do investidor</td>
+ <td>Relatar para o usuário seu histórico e detalhes de seus investimentos</td>
 </tr>
 
 <tr>
  <th>Pré-Condições</th>
- <td>Método, duração e ativo que será investido já devem estar decididos</td>
+ <td>Usuário precisa ter feito algum investimento</td>
 </tr>
 
 <tr>
  <th>Pós-Condições</th>
- <td>O investidor terá investido nos ativos escolhidos</td>
+ <td>Usuário terá um relatório com detalhes dos seus investimentos passados</td>
 </tr>
 </table>
 
 ### Fluxo principal
 ```
-1. FEInvest solicita um investimento de alocação nos ativos desejados;
-2. FEInvest recebe um comprovante de que a alocação foi feita;
-3. FEInvest informa ao investidor que os ativos foram investidos e envia o comprovante.
+1. Usuário acessa sistema.
+2. Sistema exibe opções para o usuário.
+3. Usuário escolhe a opção de consultar investimento.
+4. Sistema exibe os investimentos feitos previamente.
+5. Usuário seleciona o investimento.
+6. Sistema exibe informações e relatórios do investimento.
 ```
-
-# CSU004 - Gerar relatório de investimentos
-
-<table>
-<tr>
- <th>Ator(es)</th>
- <td>FEInvest</td>
-</tr>
-
-<tr>
- <th>Resumo</th>
- <td>Criar um documento relatando sobre o resultado da alocação dos ativos</td>
-</tr>
-
-<tr>
- <th>Pré-Condições</th>
- <td>Fim da duração do investimento escolhida pelo investidor</td>
-</tr>
-
-<tr>
- <th>Pós-Condições</th>
- <td>O investidor terá informações sobre o retorno</td>
-</tr>
-</table>
-
-### Fluxo principal
+### Fluxo alternativo
 ```
-1. FEInvest recebe retorno da alocação dos ativos;
-2. FEInvest gera um relatório sobre os resultados do investimento;
-3. FEInvest envia ao investidor o relatório.
+4.1 Sistema não encontra investimentos do usuário.
+4.2 Sistema retorna para o usuário que não existe nenhum histórico de investimentos.
 ```
