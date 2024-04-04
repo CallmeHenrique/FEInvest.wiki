@@ -1,4 +1,4 @@
-![To Be](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/Processo%20To%20Be.png)
+![To Be - Realizar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Realizar%20Investimento.png)
 
 ## Pontos de melhorias do _As Is_ para _To Be_:
 1. Criar registros com informações dos investidores;
