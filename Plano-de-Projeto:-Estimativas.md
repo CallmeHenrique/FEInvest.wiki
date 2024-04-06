@@ -1,7 +1,8 @@
 | Caso de Uso | Tipo de Interação | Regras de Negócio | Entidades | Tipo de Manipulação | Total de PNAs|
 |-------------|-------------------|-------------------|-----------|---------------------|--------------|
-| CSU001 - Logar |
-| CSU002 - Cadastrar |
-| CSU003 - Realizar Investimento |
-| CSU004 - Consultar Investimento |
-| CSU005 - Consultar Ativos |
+| CSU001 - Logar | 3 | 1 | 1 | 1 | 6 |
+| CSU002 - Cadastrar | 3 | 1 | 1 | 3 | 8 |
+| CSU003 - Realizar Investimento | 3 | 2 | 1 | 2 | 8 |
+| CSU004 - Consultar Investimento | 3 | 2 | 1 | 1 | 7 |
+| CSU005 - Consultar Ativos | 3 | 1 | 2 | 1 | 7 |
+| Total | 15 | 7 | 6 | 8 | 36 |
