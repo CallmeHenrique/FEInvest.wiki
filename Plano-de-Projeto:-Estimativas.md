@@ -6,7 +6,7 @@
 | CSU003 - Realizar Investimento | 3 | 2 | 1 | 2 | 8 | 23 | 5,1 |
 | CSU004 - Consultar Investimento | 3 | 2 | 1 | 1 | 7 | 23 | 4,5 |
 | CSU005 - Consultar Ativos | 3 | 1 | 2 | 1 | 7 | 23 | 4,5 |
-| Total | 15 | 7 | 2 | 1 | 7 | 23 | 4,5 |
+| Total | 15 | 7 | 6 | 8 | 36 | - | 23 |
 
 ### Cálculo da estimativa
 
