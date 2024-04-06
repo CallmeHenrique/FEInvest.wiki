@@ -1,4 +1,4 @@
-# CSU001 - Acessar Sistema
+# CSU001 - Logar
 
 <table>
 <tr>
@@ -37,7 +37,46 @@
 4.3 Sistema libera acesso ao aplicativo.
 ```
 
-# CSU002 - Realizar Investimento
+# CSU002 - Cadastrar
+
+<table>
+<tr>
+ <th>Ator(es)</th>
+ <td>Usuário</td>
+</tr>
+
+<tr>
+ <th>Resumo</th>
+ <td>Liberar acesso ao sistema para usuário</td>
+</tr>
+
+<tr>
+ <th>Pré-Condições</th>
+ <td>Usuário precisa ter acesso ao aplicativo</td>
+</tr>
+
+<tr>
+ <th>Pós-Condições</th>
+ <td>Os registros do usuário estará armazenado na FEInvest</td>
+</tr>
+</table>
+
+### Fluxo principal
+```
+1. Usuário acessa sistema.
+2. Sistema exibe campos de identificação do usuário.
+3. Usuário insere as informações de identificação.
+4. Sistema valida as informações e verifica se usuário já está cadastrado.
+5. Sistema libera acesso ao aplicativo.
+```
+### Fluxo alternativo
+```
+4.1 Sistema não encontra registros do usuário.
+4.2 Sistema cadastra o usuário com as informações enviadas.
+4.3 Sistema libera acesso ao aplicativo.
+```
+
+# CSU003 - Realizar Investimento
 
 <table>
 <tr>
@@ -81,7 +120,7 @@
 9.3 Sistema retorna mensagem de cancelamento do investimento.
 ```
 
-# CSU003 - Consultar Investimento
+# CSU004 - Consultar Investimento
 
 <table>
 <tr>
@@ -120,7 +159,7 @@
 4.2 Sistema retorna para o usuário que não existe nenhum histórico de investimentos.
 ```
 
-# CSU004 - Consultar Ativos
+# CSU005 - Consultar Ativos
 
 <table>
 <tr>
