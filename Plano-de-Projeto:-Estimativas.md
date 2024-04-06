@@ -9,12 +9,4 @@
 | Total | 15 | 7 | 6 | 8 | 36 | - | 23 |
 
 ### Cálculo da estimativa
-
-**DA = 23**
-
-**Complexidade = 1**
-
-**PA = PNA x C = 36 x 1 = 36**
-
-
-![Calculo](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/Pontos.png)
+![Calculo](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/Estimativas.png)
