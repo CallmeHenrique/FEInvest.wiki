@@ -1,1 +1,2 @@
-A
+| Caso de Uso | Tipo de Interação | Regras de Negócio | Entidades | Tipo de Manipulação | Total de PNAs|
+------------------------------------------------------------------------------------------------------
