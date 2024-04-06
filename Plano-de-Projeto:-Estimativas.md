@@ -10,10 +10,11 @@
 
 ### Cálculo da estimativa
 
-PA: 36 pontos
+**DA = 23**
 
-DA: 23 pontos
+**Complexidade = 1**
 
-Cálculo:
+**PA = PNA x C = 36 x 1 = 36**
 
-PA x DA / 36 = 
+
+![Calculo](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/Pontos.png)
