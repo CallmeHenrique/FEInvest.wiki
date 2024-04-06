@@ -1,3 +1,4 @@
+## Estimativa baseada em Pontos de UC
 | Caso de Uso | Tipo de Interação | Regras de Negócio | Entidades | Tipo de Manipulação | Total de PNAs|
 |-------------|-------------------|-------------------|-----------|---------------------|--------------|
 | CSU001 - Logar | 3 | 1 | 1 | 1 | 6 |
@@ -6,3 +7,13 @@
 | CSU004 - Consultar Investimento | 3 | 2 | 1 | 1 | 7 |
 | CSU005 - Consultar Ativos | 3 | 1 | 2 | 1 | 7 |
 | Total | 15 | 7 | 6 | 8 | 36 |
+
+### Cálculo da estimativa
+
+PA: 36 pontos
+
+DA: 23 pontos
+
+Cálculo:
+
+PA x DA / 36 = 
