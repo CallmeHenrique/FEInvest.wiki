@@ -164,7 +164,7 @@
 <table>
 <tr>
  <th>Ator(es)</th>
- <td>Usuário</td>
+ <td>Usuário e API</td>
 </tr>
 
 <tr>
@@ -179,7 +179,7 @@
 
 <tr>
  <th>Pós-Condições</th>
- <td>Usuário terá um relatório com detalhes do ativo desejado</td>
+ <td>Usuário terá um relatório com detalhes do ativo desejado com informações fornecidas pela API</td>
 </tr>
 </table>
 
@@ -190,5 +190,7 @@
 3. Usuário escolhe a opção consultar ativos.
 4. Sistema exibe os ativos.
 5. Usuário seleciona um ativo.
-6. Sistema exibe relatório sobre ativo escolhido.
+6. Sistema solicita para API informações sobre o ativo escolhido.
+7. API retorna informações para Sistema.
+8. Sistema exibe relatório sobre ativo escolhido com informações da API.
 ```
