@@ -53,4 +53,4 @@ CSU004 - Consultar Investimento: 1 - Simples - Ler
 CSU005 - Consultar Ativos: 1 - Simples - Ler
 
 ### Cálculo da estimativa
-![Calculo](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/Estimativas.png)
+![Calculo](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/EstimativasCalculos.png)
