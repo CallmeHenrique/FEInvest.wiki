@@ -177,7 +177,7 @@
 
 ### Fluxo principal
 ```
-1. Usuário acessa sistema.
+1. Usuário faz a tratativa descrita na especificação de Casos de Uso CSU001 - Login.
 2. Sistema exibe opções para o usuário.
 3. Usuário escolhe a opção consultar ativos.
 4. Sistema exibe os ativos.
