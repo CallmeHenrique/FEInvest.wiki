@@ -168,5 +168,63 @@ Dados de saída: Comprovante de investimento.
 
 ## Consultar Investimento
 ![Consultar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Consultar%20Investimento.png)
+
+1. Acessar Sistema
+
+Dados de entrada: N/A.
+
+Sequência de atividades:
+```
+I. Usuário executa o login ou cadastro no sistema.
+```
+
+Dados de saída: Tela de opções para o usuário.
+
+2. Seleciona Opção de Investimento
+
+Dados de entrada: Tela de opções para o usuário.
+
+Sequência de atividades:
+```
+I. Usuário seleciona a opção "Consulta" na tela de opções.
+```
+
+Dados de saída: N/A.
+
+3. Exibe histórico de investimentos
+
+Dados de entrada: N/A.
+
+Sequência de atividades:
+```
+I. Sistema busca no banco de dados histórico dos investimentos do usuário.
+II. Sistema gera tela com todos os investimentos feitos pelo usuário.
+```
+
+Dados de saída: Investimentos anteriormente feitos pelo usuário.
+
+4. Seleciona o investimento que deseja consultar
+
+Dados de entrada: Histórico de investimentos feito pelo usuário.
+
+Sequência de atividades:
+```
+I. Usuário seleciona o investimento que deseja consultar.
+```
+
+Dados de saída: Investimento selecionado.
+
+5. Exibe informações do investimento
+
+Dados de entrada: Investimento selecionado pelo usuário.
+
+Sequência de atividades:
+```
+I. Sistema busca informações especificas do investimento selecionado pelo usuário.
+II. Sistema gera um relatório contendo todas as características e status do investimento.
+```
+
+Dados de saída: Relatório sobre o investimento selecionado.
+
 ## Consultar Ativos
 ![Consultar Ativos](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Consultar%20Ativos.png)
