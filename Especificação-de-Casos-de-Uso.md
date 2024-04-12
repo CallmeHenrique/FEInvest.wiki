@@ -1,4 +1,4 @@
-# CSU001 - Logar
+# CSU001 - Login
 
 <table>
 <tr>
@@ -94,7 +94,7 @@
 
 ### Fluxo principal
 ```
-1. Usuário acessa sistema.
+1. Usuário faz a tratativa descrita na especificação de Casos de Uso CSU001 - Login.
 2. Sistema exibe opções para o usuário.
 3. Usuário escolhe a opção de tipo de investimento.
 4. Sistema exibe opções de solicitação.
@@ -138,7 +138,7 @@
 
 ### Fluxo principal
 ```
-1. Usuário acessa sistema.
+1. Usuário faz a tratativa descrita na especificação de Casos de Uso CSU001 - Login.
 2. Sistema exibe opções para o usuário.
 3. Usuário escolhe a opção de consultar investimento.
 4. Sistema exibe os investimentos feitos previamente.
