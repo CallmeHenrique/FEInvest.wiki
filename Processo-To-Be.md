@@ -186,7 +186,7 @@ Dados de entrada: Tela de opções para o usuário.
 
 Sequência de atividades:
 ```
-I. Usuário seleciona a opção "Consulta" na tela de opções.
+I. Usuário seleciona a opção "Consulta de Investimento" na tela de opções.
 ```
 
 Dados de saída: N/A.
@@ -227,4 +227,61 @@ II. Sistema gera um relatório contendo todas as características e status do in
 Dados de saída: Relatório sobre o investimento selecionado.
 
 ## Consultar Ativos
-![Consultar Ativos](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Consultar%20Ativos.png)
+![Consultar Ativos](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Consultar%20Ativos%20v2.0.png)
+
+1. Acessar Sistema
+
+Dados de entrada: N/A.
+
+Sequência de atividades:
+```
+I. Usuário executa o login ou cadastro no sistema.
+```
+
+Dados de saída: Tela de opções para o usuário.
+
+2. Seleciona Opção de Consulta de Ativos
+
+Dados de entrada: Tela de opções para o usuário.
+
+Sequência de atividades:
+```
+I. Usuário seleciona a opção "Consulta de Ativos" na tela de opções.
+```
+
+Dados de saída: N/A.
+
+3. Exibe os ativos da empresa
+
+Dados de entrada: N/A.
+
+Sequência de atividades:
+```
+I. Sistema  histórico dos investimentos do usuário.
+II. Sistema gera tela com todos os investimentos feitos pelo usuário.
+```
+
+Dados de saída: Investimentos anteriormente feitos pelo usuário.
+
+4. Seleciona o investimento que deseja consultar
+
+Dados de entrada: Histórico de investimentos feito pelo usuário.
+
+Sequência de atividades:
+```
+I. Usuário seleciona o investimento que deseja consultar.
+```
+
+Dados de saída: Investimento selecionado.
+
+5. Exibe informações do investimento
+
+Dados de entrada: Investimento selecionado pelo usuário.
+
+Sequência de atividades:
+```
+I. Sistema busca informações especificas do investimento selecionado pelo usuário.
+II. Sistema gera um relatório contendo todas as características e status do investimento.
+```
+
+Dados de saída: Relatório sobre o investimento selecionado.
