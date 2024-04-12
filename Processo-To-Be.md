@@ -74,7 +74,7 @@ Dados de saída: Tela de opções para o usuário.
 
 1. Acessar Sistema
 
-Dados de entrada: Informações do usuário.
+Dados de entrada: N/A.
 
 Sequência de atividades:
 ```
