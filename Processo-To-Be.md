@@ -251,37 +251,60 @@ I. Usuário seleciona a opção "Consulta de Ativos" na tela de opções.
 
 Dados de saída: N/A.
 
-3. Exibe os ativos da empresa
+3. Solicita informações para API de Ativos
 
 Dados de entrada: N/A.
 
 Sequência de atividades:
 ```
-I. Sistema  histórico dos investimentos do usuário.
-II. Sistema gera tela com todos os investimentos feitos pelo usuário.
+I. Sistema solicita informações atualizadas dos ativos disponíveis para investimento.
 ```
 
-Dados de saída: Investimentos anteriormente feitos pelo usuário.
+Dados de saída: Solicitação para API.
 
-4. Seleciona o investimento que deseja consultar
+4. Envia informações solicitadas
 
-Dados de entrada: Histórico de investimentos feito pelo usuário.
+Dados de entrada: Solicitação para API.
 
 Sequência de atividades:
 ```
-I. Usuário seleciona o investimento que deseja consultar.
+I. API reune todas as informações sobre os ativos disponíveis.
 ```
 
-Dados de saída: Investimento selecionado.
+Dados de saída: Informações dos ativos.
 
-5. Exibe informações do investimento
+5. Exibe os ativos disponíveis
 
-Dados de entrada: Investimento selecionado pelo usuário.
+Dados de entrada: Informações dos ativos
 
 Sequência de atividades:
 ```
-I. Sistema busca informações especificas do investimento selecionado pelo usuário.
-II. Sistema gera um relatório contendo todas as características e status do investimento.
+I. Sistema filtra os dados recebidos da API.
+II. Sistema monta uma lista com as principais informações dos ativos.
 ```
 
-Dados de saída: Relatório sobre o investimento selecionado.
+Dados de saída: Lista de ativos disponíveis para investimento.
+
+6. Seleciona o ativo
+
+Dados de entrada: Lista de ativos.
+
+Sequência de atividades:
+```
+I. Usuário seleciona qual ativo deseja obter mais informações.
+```
+
+Dados de saída: Ativo selecionado pelo usuário.
+
+7. Gera relatório do ativo escolhido
+
+Dados de entrada: Ativo escolhido pelo usuário
+
+Sequência de atividades:
+```
+I. Sistema reune as informações enviadas pela API do ativo escolhido.
+II. Sistema gera um relatório com as informações do ativo escolhido.
+III. Sistema envia o relatório para o usuário.
+```
+
+Dados de saída: Relatório com as informações do ativo escolhido pelo usuário.
