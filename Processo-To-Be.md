@@ -135,7 +135,8 @@ Dados de entrada: Relatório e opções de características.
 
 Sequência de atividades:
 ```
-I. Usuário informa características do investimento que deseja realizar, como duração, quantidade (R$), quantos ativos e etc.
+I. Usuário informa características do investimento que deseja realizar, como duração,
+quantidade (R$), quantos ativos e etc.
 ```
 
 Dados de saída: Características preenchidas pelo usuário.
@@ -147,7 +148,8 @@ Dados de entrada: Características do investimento.
 Sequência de atividades:
 ```
 I. Sistema reune todas as informações fornecidas pelo usuário.
-II. Sistema realiza o(s) investimento(s) no(s) ativo(s) selecionado(s) pelo usuário de acordo com as características fornecidas.
+II. Sistema realiza o(s) investimento(s) no(s) ativo(s) selecionado(s) pelo usuário de acordo com as
+características fornecidas.
 ```
 
 Dados de saída: Confirmação e informações do investimento feito.
