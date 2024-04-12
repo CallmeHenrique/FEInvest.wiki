@@ -18,7 +18,7 @@
 
 <tr>
  <th>Pós-Condições</th>
- <td>Os registros do usuário estará armazenado na FEInvest</td>
+ <td>O usuário terá acesso ao sistema de investimentos</td>
 </tr>
 </table>
 
@@ -33,7 +33,7 @@
 ### Fluxo alternativo
 ```
 4.1 Sistema não encontra registros do usuário.
-4.2 Sistema cadastra o usuário com as informações enviadas.
+4.2 Sistema faz a tratativa descrita na especificação de Casos de Uso CSU002 - Cadastrar.
 4.3 Sistema libera acesso ao aplicativo.
 ```
 
@@ -47,7 +47,7 @@
 
 <tr>
  <th>Resumo</th>
- <td>Liberar acesso ao sistema para usuário</td>
+ <td>Registrar no banco de dados as informações do usuário</td>
 </tr>
 
 <tr>
@@ -57,23 +57,15 @@
 
 <tr>
  <th>Pós-Condições</th>
- <td>Os registros do usuário estará armazenado na FEInvest</td>
+ <td>Os registros do usuário estará armazenado no banco de dados</td>
 </tr>
 </table>
 
 ### Fluxo principal
 ```
-1. Usuário acessa sistema.
-2. Sistema exibe campos de identificação do usuário.
-3. Usuário insere as informações de identificação.
-4. Sistema valida as informações e verifica se usuário já está cadastrado.
-5. Sistema libera acesso ao aplicativo.
-```
-### Fluxo alternativo
-```
-4.1 Sistema não encontra registros do usuário.
-4.2 Sistema cadastra o usuário com as informações enviadas.
-4.3 Sistema libera acesso ao aplicativo.
+1. Usuário envia as informações para cadastro.
+2. Sistema recebe informações do usuário.
+5. Sistema realiza o cadastro das informações no banco de dados.
 ```
 
 # CSU003 - Realizar Investimento
