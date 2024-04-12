@@ -11,9 +11,19 @@ Fonte: <a href="https://veja.abril.com.br/coluna/radar/pesquisa-mostra-o-que-tra
 
 # Nível de Reuso de Componentes
 <p>
-Fontes das APIs que podem ser utilizadas: <br>
-<a href="https://brapi.dev/docs">brapi</a> - APIs de busca de cotações e criptomoedas <br>
-<a href="https://console.hgbrasil.com/documentation/finance">HG Brasil</a> - APIs de dados financeiros e busca de índices
+
+## Análise de Dominio:
+- Mercado Financeiro: O mercado financeiro abrange uma ampla gama de atividades, incluindo ações, títulos, fundos mútuos, criptomoedas, commodities e derivativos. E atualmente temos um cenário nacional favorável para investimentos, portanto aprender sobre investimentos financeiros pode ser uma tendência.<br>
+Fonte: [5 tendências para o mercado de investimentos em 2024](https://www.terra.com.br/economia/5-tendencias-para-o-mercado-de-investimentos-em-2024,f24f90165bfd0f2ae88676016ca6b3fbfp248cqh.html)
+
+- Educação financeira: Uma pesquisa da Universidade do Alabama mostra que o conhecimento financeiro influencia a relação dos indivíduos com o dinheiro e cada vez mais pesquisas têm mostrado como a educação financeira pode melhorar a perspectiva de sucesso das pessoas.<br>
+Fonte: [Como a tecnologia pode impactar a educação financeira?](https://files.eric.ed.gov/fulltext/EJ941903.pdf) 
+
+## Requisitos
+Serão reutilizados componentes como APIs para recuperar dados sobre o cenário financeiro.<br>
+APIs que podem ser utilizadas: <br>
+- <a href="https://brapi.dev/docs">brapi</a> - APIs de busca de cotações e criptomoedas <br>
+- <a href="https://console.hgbrasil.com/documentation/finance">HG Brasil</a> - APIs de dados financeiros e busca de índices
 </p>
 
 # Técnicas de Reuso - Linha de Produto de Software
