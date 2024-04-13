@@ -25,7 +25,7 @@
 |O período de monitoramento do software pode ser insuficiente para observar algum erro mais específico|Média|Baixo|Baixa Importância|
 |Caso haja possiveis alterações nas APIs, pode ser necessário a alteração do processo de Consulta de Ativos|Baixa|Médio|Baixa Importância|
 |O mercado pode requisitar uma nova funcionalidade não prevista anteriormente na Análise do Negócio|Baixa|Baixo|Baixa Importância|
-|Pode haver uma indisponibilidade no serviços de APIs|Baixa|Baixa|Baixa Importância|
+|Pode haver uma indisponibilidade no serviços de APIs|Baixa|Baixo|Baixa Importância|
 
 ## Prevenção de Riscos e Plano de Contingência
 ## Avaliação de Riscos
