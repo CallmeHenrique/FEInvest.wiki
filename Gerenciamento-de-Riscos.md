@@ -43,10 +43,10 @@
 ## Prevenção de Riscos e Planos de Contingência de Riscos
 |**Fonte**|**Risco**|**Plano de contingência**|
 |-----|-------------|-------|
-|Pessoa|Os usuários podem não entender como funciona o mercado financeiro|****|
-|Tecnologia|O tamanho do banco de dados previsto pode não ser o suficiente para armazenar as informações necessárias|*****|
-|Pessoa|O mercado pode ter uma grande queda na bolsa de valores|*****|
-|Pessoa|O cliente podem ter uma perda de valores em investimentos|*****|
+|Pessoa|Os usuários podem não entender como funciona o mercado financeiro|Rever o Suporte ao Cliente, Fazer Parcerias Educacionais, Desenvolver Recursos de Autoatendimento|
+|Tecnologia|O tamanho do banco de dados previsto pode não ser o suficiente para armazenar as informações necessárias|Implementação de escalabilidade, Otimização de Dados, Expansão Rápida nas emergências, Comunicar os Stakeholders|
+|Pessoa|O mercado pode ter uma grande queda na bolsa de valores|Gerenciamento de Riscos, Aplicar aconselhamentos financeiros, falar sobre Liquidez e Reservas de Emergência|
+|Pessoa|O cliente podem ter uma perda de valores em investimentos|Prover avaliações individuais, Aconselhamento financeiro personalizado|
 |Projeto|O custo de Regularização pode variar caso uma licença seja rejeitada|*****|
 |Projeto|O período de monitoramento do software pode ser insuficiente para observar algum erro mais específico|*****|
 |Tecnologia|Caso haja possiveis alterações nas APIs, pode ser necessário a alteração do processo de Consulta de Ativos|*****|
