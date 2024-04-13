@@ -19,10 +19,10 @@
 |-----|-------------|-------|-----------|
 |Os usuários podem não entender como funciona o mercado financeiro|Média|Alto|Alta Importância|
 |O tamanho do banco de dados previsto pode não ser o suficiente para armazenar as informações necessárias|Média|Alto|Alta Importância|
-|O período de monitoramento do software pode ser insuficiente para observar algum erro mais específico|Média|Baixo|Baixa Importância|
 |O mercado pode ter uma grande queda na bolsa de valores|Média|Médio|Média Importância|
 |O cliente podem ter uma perda de valores em investimentos|Baixa|Alto|Média Importância|
 |O custo de Regularização pode variar caso uma licença seja rejeitada|Baixa|Alto|Média Importância|
+|O período de monitoramento do software pode ser insuficiente para observar algum erro mais específico|Média|Baixo|Baixa Importância|
 |Caso haja possiveis alterações nas APIs, pode ser necessário a alteração do processo de Consulta de Ativos|Baixa|Médio|Baixa Importância|
 |O mercado pode requisitar uma nova funcionalidade não prevista anteriormente na Análise do Negócio|Baixa|Baixo|Baixa Importância|
 |Pode haver uma indisponibilidade no serviços de APIs|Baixa|Baixa|Baixa Importância|
