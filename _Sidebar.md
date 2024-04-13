@@ -5,6 +5,7 @@
    * **Plano de Projeto**
       1. [Escopo](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Escopo)🧾
       2. [Estimativas](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Estimativas)↗️
+   * [Gestão de Riscos](https://github.com/CallmeHenrique/FEInvest/wiki/Gerenciamento-de-Riscos)
 2. **Documentos**
    * **Processos**⚙️
       1. [Processos As Is](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-As-Is) ⏪
