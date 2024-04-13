@@ -43,7 +43,7 @@
 ## Prevenção de Riscos e Planos de Contingência de Riscos
 |**Fonte**|**Risco**|**Plano de contingência**|
 |-----|-------------|-------|
-|Pessoa|Suporte ao Usuário, testes de usabilidade, desenvolvimento de um material educativo|****|
+|Pessoa|Os usuários podem não entender como funciona o mercado financeiro|****|
 |Tecnologia|O tamanho do banco de dados previsto pode não ser o suficiente para armazenar as informações necessárias|*****|
 |Pessoa|O mercado pode ter uma grande queda na bolsa de valores|*****|
 |Pessoa|O cliente podem ter uma perda de valores em investimentos|*****|
