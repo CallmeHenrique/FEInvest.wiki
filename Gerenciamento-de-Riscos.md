@@ -30,14 +30,14 @@
 ## Prevenção de Riscos e Plano de Contingência
 |**Fonte**|**Causa do Risco**|**Risco**|**Plano de redução de probabilidade**|
 |-----|-----|-------------|-------|
-|Pessoa|Tomada de decisões erradas, não aproveitar oportunidades, falta de diversificação de investimento|Os usuários podem não entender como funciona o mercado financeiro|*****|
+|Pessoa|Tomada de decisões erradas, não aproveitar oportunidades, falta de diversificação de investimento|Os usuários podem não entender como funciona o mercado financeiro|Suporte ao Usuário, testes de usabilidade, desenvolvimento de um material educativo|
 |Tecnologia|A demanda de usuários e dados transacionados podem acabar congestionando o esquema de Banco de Dados causando um desempenho lento e instabilidade do sistema|O tamanho do banco de dados previsto pode não ser o suficiente para armazenar as informações necessárias|*****|
 |Pessoa|Pânico e volatilidade causando um impacto global|O mercado pode ter uma grande queda na bolsa de valores|*****|
 |Pessoa|Falta de educação financeira e um entendimento do mercado|O cliente podem ter uma perda de valores em investimentos|*****|
 |Projeto|Novas normas burocrátcas entrem em vigor, o custo pela regularização tenha uma alteração em seu valor |O custo de Regularização pode variar caso uma licença seja rejeitada|*****|
 |Projeto|Um escopo limitado para a identificação de erros ou problemas, e atraso na identificação|O período de monitoramento do software pode ser insuficiente para observar algum erro mais específico|*****|
-|Tecnologia|*****|Caso haja possiveis alterações nas APIs, pode ser necessário a alteração do processo de Consulta de Ativos|*****|
-|Projeto|*****|O mercado pode requisitar uma nova funcionalidade não prevista anteriormente na Análise do Negócio|*****|
-|Tecnologia|*****|Pode haver uma indisponibilidade no serviços de APIs|*****|
+|Tecnologia|Rotas das requisições das APIs alteradas, mudança no formato da resposta recebida das APIs (JSON/XML)|Caso haja possiveis alterações nas APIs, pode ser necessário a alteração do processo de Consulta de Ativos|*****|
+|Projeto|Competição e inovação para se manter no mercado, Feedbacks dos usuários não coletados, Necessidades dos clientes precisarem ser modificadas|O mercado pode requisitar uma nova funcionalidade não prevista anteriormente na Análise do Negócio|*****|
+|Tecnologia|Dependência de Terceiros, Perda de Dados ou Transações nas requisições|Pode haver uma indisponibilidade no serviços de APIs|*****|
 
 ## Avaliação de Riscos
