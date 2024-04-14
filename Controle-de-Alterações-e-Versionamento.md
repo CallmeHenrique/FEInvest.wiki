@@ -11,6 +11,6 @@
 - Adição de Arquivo: Arquivos Brutos/CasosDeUso v1.2.drawio - Henrique Costa - 17:27
 
 ## 10 de Abril de 2024
-- Adição de Arquivo: Imagens/EstimativasCalculos.png - Henrique Costa - 09:40
+- Adição de Arquivo: Imagens/EstimativasCalculos.png - Henrique Costa - 21:40
 
 # Revisions - Alterações de Páginas
