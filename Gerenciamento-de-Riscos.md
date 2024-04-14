@@ -30,11 +30,11 @@
 ## Prevenção de Riscos e Planos de Redução de Probabilidade e Impacto de Riscos
 ### Fonte Pessoa
 * **Risco: Os usuários podem não entender como funciona o mercado financeiro**
-   * **Causa do Risco:**
-   * **Efeito:**
-   * **Plano de Redução de Impacto:**
-   * **Plano de Redução de Probabilidade:**
-   * **Plano de Redução de Contingência:**
+   * **Causa do Risco:** Recursos de educação financeira do aplicativo muito complexos ou superfíciais.
+   * **Efeito:** Perda de valor financeiro, necessidade de maior tempo para o aprendizado.
+   * **Plano de Redução de Impacto:** Aprofundar os conteúdos e diminuir a complexidade da informação passada para os usuários.
+   * **Plano de Redução de Probabilidade:** Conversar com os usuários quais os conteúdos mais complexos e quais são mais superfíciais para otimizar esses conteúdos.
+   * **Plano de Redução de Contingência:** Contratar consultores financeiros que possuem experiência na área de educação financeira para melhorar os métodos de aprendizado do aplicativo.
 
 * **Risco: O mercado pode ter uma grande queda na bolsa de valores**
    * **Causa do Risco:**
