@@ -73,14 +73,14 @@
 - Gerar relatório sobre os Ativos.
 - Gerar comprovante de Investimento;
 
-## <<Serviço Manipular Entidades>>
+### <<Serviço Manipular Entidades>>
 - Validar Informações do Usuário;
 - Cadastrar o Usuário;
 - Solicitar informações sobre os Ativos para API;
 - Realizar Investimento;
 - Cancelar Investimento.
 
-## <<Serviço Exibir Informações>>
+### <<Serviço Exibir Informações>>
 - Exibir Ativos;
 - Exibir histórico de Investimentos;
 - Exibir tipos de Investimentos;
