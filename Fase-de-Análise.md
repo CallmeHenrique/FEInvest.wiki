@@ -33,7 +33,37 @@
 - Exibir relatório sobre Ativo.
 
 # Operações Candidatas do Projeto
+- Validar Informações do Usuário;
+- Cadastrar o Usuário;
+- Exibir tipos de Investimentos;
+- Gerar relatórios de Investimentos;
+- Realizar Investimento;
+- Cancelar Investimento;
+- Gerar comprovante de Investimento;
+- Exibir histórico de Investimentos;
+- Exibir Ativos;
+- Solicitar informações sobre os Ativos para API;
+- Gerar relatório sobre os Ativos.
 
 # Serviços Candidatos do Projeto
+
+## Agrupamento por Entidade de Dados
+
+### <<Serviço Usuário>>
+- Validar Informações do Usuário;
+- Cadastrar o Usuário;
+
+### <<Serviço Investimentos>>
+- Exibir tipos de Investimentos;
+- Gerar relatórios de Investimentos;
+- Realizar Investimento;
+- Cancelar Investimento;
+- Gerar comprovante de Investimento;
+- Exibir histórico de Investimentos;
+
+### <<Serviço Ativos>>
+- Exibir Ativos;
+- Solicitar informações sobre os Ativos para API;
+- Gerar relatório sobre os Ativos.
 
 # Análise de Gaps
