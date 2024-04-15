@@ -91,11 +91,11 @@
 |Usuário|Validar Informações do Usuário|Operação não existente|
 |Usuário|Cadastrar o Usuário|Operação não existente|
 |Investimentos|Exibir tipos de Investimentos|Operação não existente|
-|Investimentos|Gerar relatórios de Investimentos||
-|Investimentos|Realizar Investimento||
-|Investimentos|Cancelar Investimento||
-|Investimentos|Gerar comprovante de Investimento||
-|Investimentos|Exibir histórico de Investimentos||
-|Ativos|Exibir Ativos||
-|Ativos|Solicitar informações sobre os Ativos para API||
-|Ativos|Gerar relatório sobre os Ativos||
+|Investimentos|Gerar relatórios de Investimentos|Operação não existente|
+|Investimentos|Realizar Investimento|Operação não existente|
+|Investimentos|Cancelar Investimento|Operação não existente|
+|Investimentos|Gerar comprovante de Investimento|Operação não existente|
+|Investimentos|Exibir histórico de Investimentos|Operação não existente|
+|Ativos|Exibir Ativos|Operação não existente|
+|Ativos|Solicitar informações sobre os Ativos para API|Operação realizada parcialmente por um serviço|
+|Ativos|Gerar relatório sobre os Ativos|Operação não existente|
