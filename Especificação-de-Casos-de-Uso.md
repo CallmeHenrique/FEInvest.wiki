@@ -94,22 +94,21 @@
 
 ### Fluxo principal
 ```
-1. Usuário faz a tratativa descrita na especificação de Casos de Uso CSU001 - Login.
-2. Sistema exibe opções para o usuário.
-3. Usuário escolhe a opção de tipo de investimento.
-4. Sistema exibe opções de solicitação.
-5. Usuário escolhe o tipo de investimento.
-6. Sistema gera relatório com os investimentos do tipo selecionado.
-7. Usuário escolher como investir, quanto tempo, onde investir.
-8. Sistema exibe opção de confirmar investimento.
-9. Usuário confirma investimento.
-10. Sistema faz o investimento no ativo e envia comprovante para o usuário.
+1. Sistema exibe opções para o usuário.
+2. Usuário escolhe a opção de tipo de investimento.
+3. Sistema exibe opções de solicitação.
+4. Usuário escolhe o tipo de investimento.
+5. Sistema gera relatório com os investimentos do tipo selecionado.
+6. Usuário escolher como investir, quanto tempo, onde investir.
+7. Sistema exibe opção de confirmar investimento.
+8. Usuário confirma investimento.
+9. Sistema faz o investimento no ativo e envia comprovante para o usuário.
 ```
 ### Fluxo alternativo
 ```
-9.1 Usuário rejeita o investimento.
-9.2 Sistema cancela o investimento.
-9.3 Sistema retorna mensagem de cancelamento do investimento.
+8.1 Usuário rejeita o investimento.
+8.2 Sistema cancela o investimento.
+8.3 Sistema retorna mensagem de cancelamento do investimento.
 ```
 
 # CSU004 - Consultar Investimento
@@ -138,17 +137,16 @@
 
 ### Fluxo principal
 ```
-1. Usuário faz a tratativa descrita na especificação de Casos de Uso CSU001 - Login.
-2. Sistema exibe opções para o usuário.
-3. Usuário escolhe a opção de consultar investimento.
-4. Sistema exibe os investimentos feitos previamente.
-5. Usuário seleciona o investimento.
-6. Sistema exibe informações e relatórios do investimento.
+1. Sistema exibe opções para o usuário.
+2. Usuário escolhe a opção de consultar investimento.
+3. Sistema exibe os investimentos feitos previamente.
+4. Usuário seleciona o investimento.
+5. Sistema exibe informações e relatórios do investimento.
 ```
 ### Fluxo alternativo
 ```
-4.1 Sistema não encontra investimentos do usuário.
-4.2 Sistema retorna para o usuário que não existe nenhum histórico de investimentos.
+3.1 Sistema não encontra investimentos do usuário.
+3.2 Sistema retorna para o usuário que não existe nenhum histórico de investimentos.
 ```
 
 # CSU005 - Consultar Ativos
@@ -177,12 +175,11 @@
 
 ### Fluxo principal
 ```
-1. Usuário faz a tratativa descrita na especificação de Casos de Uso CSU001 - Login.
-2. Sistema exibe opções para o usuário.
-3. Usuário escolhe a opção consultar ativos.
-4. Sistema exibe os ativos.
-5. Usuário seleciona um ativo.
-6. Sistema solicita para API informações sobre o ativo escolhido.
-7. API retorna informações para Sistema.
-8. Sistema exibe relatório sobre ativo escolhido com informações da API.
+1. Sistema exibe opções para o usuário.
+2. Usuário escolhe a opção consultar ativos.
+3. Sistema exibe os ativos.
+4. Usuário seleciona um ativo.
+5. Sistema solicita para API informações sobre o ativo escolhido.
+6. API retorna informações para Sistema.
+7. Sistema exibe relatório sobre ativo escolhido com informações da API.
 ```
