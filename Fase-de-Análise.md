@@ -86,3 +86,11 @@
 - Exibir tipos de Investimentos;
 
 # Análise de Gaps
+|Serviço Candidato|Operação Candidata|Cenários de Reuso|
+|-----------------|------------------|-----------------|
+|Usuário|Validar Informações do Usuário|Operação não existente|
+|Usuário|Cadastrar o Usuário|Operação não existente|
+|Investimentos|Exibir tipos de Investimentos|Operação não existente|
+|Investimentos|
+|Investimentos|
+|Investimentos|
