@@ -99,3 +99,6 @@
 |Ativos|Exibir Ativos|Operação não existente|
 |Ativos|Solicitar informações sobre os Ativos para API|Operação realizada parcialmente por um serviço|
 |Ativos|Gerar relatório sobre os Ativos|Operação não existente|
+
+* Operação não existente - Será necessário desenvolver o componente do serviço;
+* Operação realizada parcialmente por um serviço - Será necessário complementar um serviço já existente. 
