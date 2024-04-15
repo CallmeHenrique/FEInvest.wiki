@@ -66,4 +66,23 @@
 - Solicitar informações sobre os Ativos para API;
 - Gerar relatório sobre os Ativos.
 
+## Agrupamento por Tarefas e Utilitários
+
+### <<Serviço Gerar Relatório>>
+- Gerar relatórios de Investimentos;
+- Gerar relatório sobre os Ativos.
+- Gerar comprovante de Investimento;
+
+## <<Serviço Manipular Entidades>>
+- Validar Informações do Usuário;
+- Cadastrar o Usuário;
+- Solicitar informações sobre os Ativos para API;
+- Realizar Investimento;
+- Cancelar Investimento.
+
+## <<Serviço Exibir Informações>>
+- Exibir Ativos;
+- Exibir histórico de Investimentos;
+- Exibir tipos de Investimentos;
+
 # Análise de Gaps
