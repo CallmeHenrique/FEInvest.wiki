@@ -6,7 +6,7 @@
 - Liberar acesso ao Sistema;
 - Exibir tipos de Investimentos;
 - Gerar relatórios de Investimentos;
-- Realizar Investimentos;
+- Efetuar Investimentos;
 - Gerar comprovante do Investimento;
 - Exibir histórico de Investimentos;
 - Exibir informações sobre o Investimento;
@@ -37,7 +37,7 @@
 - Cadastrar o Usuário;
 - Exibir tipos de Investimentos;
 - Gerar relatórios de Investimentos;
-- Realizar Investimento;
+- Efetuar Investimento;
 - Cancelar Investimento;
 - Gerar comprovante de Investimento;
 - Exibir histórico de Investimentos;
@@ -56,7 +56,7 @@
 ### <<Serviço Investimentos>>
 - Exibir tipos de Investimentos;
 - Gerar relatórios de Investimentos;
-- Realizar Investimento;
+- Efetuar Investimento;
 - Cancelar Investimento;
 - Gerar comprovante de Investimento;
 - Exibir histórico de Investimentos;
@@ -77,7 +77,7 @@
 - Validar Informações do Usuário;
 - Cadastrar o Usuário;
 - Solicitar informações sobre os Ativos para API;
-- Realizar Investimento;
+- Efetuar Investimento;
 - Cancelar Investimento.
 
 ### <<Serviço Exibir Informações>>
@@ -92,7 +92,7 @@
 |Usuário|Cadastrar o Usuário|Operação não existente|
 |Investimentos|Exibir tipos de Investimentos|Operação não existente|
 |Investimentos|Gerar relatórios de Investimentos|Operação não existente|
-|Investimentos|Realizar Investimento|Operação não existente|
+|Investimentos|Efetuar Investimento|Operação não existente|
 |Investimentos|Cancelar Investimento|Operação não existente|
 |Investimentos|Gerar comprovante de Investimento|Operação não existente|
 |Investimentos|Exibir histórico de Investimentos|Operação não existente|
