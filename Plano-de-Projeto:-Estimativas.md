@@ -52,5 +52,10 @@ CSU004 - Consultar Investimento: 1 - Simples - Ler
 
 CSU005 - Consultar Ativos: 1 - Simples - Ler
 
-### Cálculo da estimativa
-![Calculo](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/EstimativasCalculos.png)
+## Cálculo da estimativa
+* Total de Pontos por UC = 16.7 pontos;
+* Valor de R$ 70,00 por 1 hora de trabalho;
+* Equipe de 3 pessoas;
+* Jornada de 8 horas de trabalho
+* Estimativa de 20 horas por PUC
+[Calculos](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/C%C3%A1lculo%20Estimativas%20v2.2.png)
