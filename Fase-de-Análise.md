@@ -63,14 +63,18 @@
 - Gerar relatório sobre os Ativos.
 - Gerar comprovante de Investimento;
 
-### <<Serviço Manipulação de Informações>>
-- Validar Informações do Usuário;
+### <<Serviço Solicitação de Informações>>
 - Solicitar informações sobre os Ativos para API;
 
 ### <<Serviço Exibir Informações>>
 - Exibir Ativos;
 - Exibir histórico de Investimentos;
 - Exibir tipos de Investimentos;
+
+## Agrupamento de Utilitários
+
+### <<Serviço Validar informação>>
+- Validar Informações do Usuário;
 
 # Análise de Gaps
 |Serviço Candidato|Operação Candidata|Cenários de Reuso|
