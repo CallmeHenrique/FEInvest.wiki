@@ -1,12 +1,12 @@
 ## Estimativa baseada em Pontos de UC
 | Caso de Uso | Tipo de Interação | Regras de Negócio | Entidades | Tipo de Manipulação | Total de PNAs| DA | PUC |
 |-------------|-------------------|-------------------|-----------|---------------------|--------------|----|-----|
-| CSU001 - Logar | 1 | 1 | 1 | 1 | 6 | 23 | 3,8 |
-| CSU002 - Cadastrar | 1 | 1 | 1 | 2 | 8 | 23 | 5,1 |
-| CSU003 - Realizar Investimento | 1 | 2 | 2 | 2 | 8 | 23 | 5,1 |
-| CSU004 - Consultar Investimento | 1 | 2 | 1 | 1 | 7 | 23 | 4,5 |
-| CSU005 - Consultar Ativos | 2 | 1 | 1 | 1 | 7 | 23 | 4,5 |
-| Total | 6 | 7 | 6 | 8 | 36 | - | 23 |
+| CSU001 - Logar                     | 1 | 1 | 1 | 1 | 4 | 23 | 2.6 |
+| CSU002 - Cadastrar                 | 1 | 1 | 1 | 2 | 5 | 23 | 3.2 |
+| CSU003 - Realizar Investimento     | 1 | 2 | 2 | 2 | 7 | 23 | 4.5 |
+| CSU004 - Consultar Investimento    | 1 | 2 | 1 | 1 | 5 | 23 | 3.2 |
+| CSU005 - Consultar Ativos          | 2 | 1 | 1 | 1 | 5 | 23 | 3.2 |
+| Total                              | 6 | 7 | 6 | 7 | 26 | - | 16.7 |
 
 ### Tipos de Interação
 CSU001 - Logar: 1 - Simples - Interação Usuário com Sistema.
