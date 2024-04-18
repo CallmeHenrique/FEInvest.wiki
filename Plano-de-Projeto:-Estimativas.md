@@ -58,4 +58,5 @@ CSU005 - Consultar Ativos: 1 - Simples - Ler
 * Equipe de 3 pessoas;
 * Jornada de 8 horas de trabalho
 * Estimativa de 20 horas por PUC
-[Calculos](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/C%C3%A1lculo%20Estimativas%20v2.2.png)
+
+![Calculos](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/C%C3%A1lculo%20Estimativas%20v2.2.png)
