@@ -71,7 +71,7 @@
 - Exibir histórico de Investimentos;
 - Exibir tipos de Investimentos;
 
-## Agrupamento de Utilitários
+## Agrupamento por Utilitários
 
 ### <<Serviço Validar informação>>
 - Validar Informações do Usuário;
