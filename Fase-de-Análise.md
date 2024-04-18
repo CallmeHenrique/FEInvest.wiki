@@ -2,6 +2,7 @@
 ## To Be
 - Exibir Campos de Identificação do Usuário;
 - Validar Informações do Usuário;
+- Logar o Usuário:
 - Cadastrar o Usuário;
 - Liberar acesso ao Sistema;
 - Exibir tipos de Investimentos;
@@ -51,6 +52,7 @@
 
 ### <<Serviço Usuário>>
 - Cadastrar o Usuário;
+- Logar o Usuário.
 
 ### <<Serviço Investimentos>>
 - Efetuar Investimento;
