@@ -50,21 +50,11 @@
 ## Agrupamento por Entidade de Dados
 
 ### <<Serviço Usuário>>
-- Validar Informações do Usuário;
 - Cadastrar o Usuário;
 
 ### <<Serviço Investimentos>>
-- Exibir tipos de Investimentos;
-- Gerar relatórios de Investimentos;
 - Efetuar Investimento;
-- Cancelar Investimento;
-- Gerar comprovante de Investimento;
-- Exibir histórico de Investimentos;
-
-### <<Serviço Ativos>>
-- Exibir Ativos;
-- Solicitar informações sobre os Ativos para API;
-- Gerar relatório sobre os Ativos.
+- Cancelar Investimento.
 
 ## Agrupamento por Tarefas e Utilitários
 
@@ -73,12 +63,9 @@
 - Gerar relatório sobre os Ativos.
 - Gerar comprovante de Investimento;
 
-### <<Serviço Manipular Entidades>>
+### <<Serviço Manipulação de Informações>>
 - Validar Informações do Usuário;
-- Cadastrar o Usuário;
 - Solicitar informações sobre os Ativos para API;
-- Efetuar Investimento;
-- Cancelar Investimento.
 
 ### <<Serviço Exibir Informações>>
 - Exibir Ativos;
