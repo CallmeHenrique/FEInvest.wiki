@@ -70,7 +70,7 @@ I. Sistema exibe menu de opções para o usuário baseado em suas informações 
 Dados de saída: Tela de opções para o usuário.
 
 ## Realizar Investimento
-![Realizar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Realizar%20Investimentoo.png)
+![Realizar Investimento](https://github.com/CallmeHenrique/FEInvest/blob/main/Imagens/To%20Be%20-%20Realizar%20Investimento%20v2.png)
 
 1. Acessar Sistema
 
@@ -141,7 +141,7 @@ quantidade (R$), quantos ativos e etc.
 
 Dados de saída: Características preenchidas pelo usuário.
 
-7. Confirmar investimento
+7. Efetuar investimento
 
 Dados de entrada: Características do investimento.
 
