@@ -37,18 +37,18 @@
    * **Plano de Redução de Contingência:** Contratar consultores financeiros que possuem experiência na área de educação financeira para melhorar os métodos de aprendizado do aplicativo.
 
 * **Risco: O mercado pode ter uma grande queda na bolsa de valores**
-   * **Causa do Risco:**
-   * **Efeito:**
-   * **Plano de Redução de Impacto:**
-   * **Plano de Redução de Probabilidade:**
-   * **Plano de Redução de Contingência:**
+   * **Causa do Risco:** Desvalorização ou queda de ações de empresas.
+   * **Efeito:** Queda nos valores dos ativos.
+   * **Plano de Redução de Impacto:** 
+   * **Plano de Redução de Probabilidade:** 
+   * **Plano de Redução de Contingência:** 
 
 * **Risco: O cliente podem ter uma perda de valores em investimentos**
-   * **Causa do Risco:**
-   * **Efeito:**
-   * **Plano de Redução de Impacto:**
-   * **Plano de Redução de Probabilidade:**
-   * **Plano de Redução de Contingência:**
+   * **Causa do Risco:** Situação não prevista que afete os valores dos ativos.
+   * **Efeito:** Prejuizo financeiro para os clientes.
+   * **Plano de Redução de Impacto:** 
+   * **Plano de Redução de Probabilidade:** Prever o máximo de situações possíveis e evitar essas situações
+   * **Plano de Redução de Contingência:** 
 
 ### Fonte Projeto
 * **Risco: O período de monitoramento do software pode ser insuficiente para observar algum erro mais específico.**
@@ -88,10 +88,10 @@
    * **Plano de Redução de Contingência:**
 
 * **Risco: O tamanho do banco de dados previsto pode não ser o suficiente para armazenar as informações necessárias.**
-   * **Causa do Risco:**
-   * **Efeito:**
-   * **Plano de Redução de Impacto:**
-   * **Plano de Redução de Probabilidade:**
-   * **Plano de Redução de Contingência:**
+   * **Causa do Risco:** Quantidade não prevista de informações (usuários, investimentos e etc) inserindo informações no banco.
+   * **Efeito:** Erro na aplicação não sendo possível realizar novos investimentos ou cadastrar novos usuários.
+   * **Plano de Redução de Impacto:** Manutenção de informações dos usuários.
+   * **Plano de Redução de Probabilidade:** Aumentar o tamanho do banco de dados.
+   * **Plano de Redução de Contingência:** 
 
 ## Avaliação de Riscos
