@@ -35,6 +35,7 @@
 
 # Operações Candidatas do Projeto
 - Validar Informações do Usuário;
+- Logar o Usuário;
 - Cadastrar o Usuário;
 - Exibir tipos de Investimentos;
 - Gerar relatórios de Investimentos;
@@ -42,7 +43,7 @@
 - Cancelar Investimento;
 - Gerar comprovante de Investimento;
 - Exibir histórico de Investimentos;
-- Exibir Ativos;
+- Obter Ativos pelo nome;
 - Solicitar informações sobre os Ativos para API;
 - Gerar relatório sobre os Ativos.
 
@@ -51,29 +52,28 @@
 ## Agrupamento por Entidade de Dados
 
 ### <<Serviço Usuário>>
-- Cadastrar o Usuário;
-- Logar o Usuário.
+- Cadastrar o Usuário.
 
-### <<Serviço Investimentos>>
-- Efetuar Investimento;
-- Cancelar Investimento.
+### <<Serviço Ativos>>
+- Obter Ativos pelo nome.
 
 ## Agrupamento por Tarefas
 
-### <<Serviço Gerar Relatório>>
+### <<Serviço Investimentos>>
+- Efetuar Investimento;
+- Gerar lista de Investimentos;
 - Gerar relatórios de Investimentos;
-- Gerar relatório sobre os Ativos.
 - Gerar comprovante de Investimento;
+- Exibir tipos de Investimentos.
 
-### <<Serviço Exibir Informações>>
-- Exibir Ativos;
-- Exibir histórico de Investimentos;
-- Exibir tipos de Investimentos;
+### <<Serviço Gerar Relatório>>
+- Gerar relatório sobre os Ativos.
 
 ## Agrupamento por Utilitários
 
 ### <<Serviço Validar informação>>
 - Validar Informações do Usuário;
+- Logar o Usuário.
 
 ### <<Serviço Solicitação de Informações>>
 - Solicitar informações sobre os Ativos para API;
