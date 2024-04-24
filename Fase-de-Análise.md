@@ -72,8 +72,7 @@
 ## Agrupamento por Utilitários
 
 ### <<Serviço Validar informação>>
-- Validar Informações do Usuário;
-- Logar o Usuário.
+- Validar Informações do Usuário.
 
 ### <<Serviço Solicitação de Informações>>
 - Solicitar informações sobre os Ativos para API;
