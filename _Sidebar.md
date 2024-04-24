@@ -6,7 +6,7 @@
       1. [Escopo](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Escopo)🧾
       2. [Estimativas](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Estimativas)↗️
       3. [Gestão de Riscos](https://github.com/CallmeHenrique/FEInvest/wiki/Gerenciamento-de-Riscos)🚫
-      4. [Cronograma e Orçamento](https://github.com/CallmeHenrique/FEInvest/wiki/Cronograma,-Or%C3%A7amento-e-Quadro-Kanban)
+      4. [Cronograma e Orçamento](https://github.com/CallmeHenrique/FEInvest/wiki/Cronograma,-Or%C3%A7amento-e-Quadro-Kanban)🕙
    * [Fase de Análise](https://github.com/CallmeHenrique/FEInvest/wiki/Fase-de-An%C3%A1lise)🔢
 2. **Documentos**
    * **Processos**⚙️
