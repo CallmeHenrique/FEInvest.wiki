@@ -3,4 +3,4 @@
 **Usuário**
 <br>+ Cadastrar o Usuário
 
--> INPUT: usuario: Dados usuario
+-> INPUT: usuario: Dado Usuário
