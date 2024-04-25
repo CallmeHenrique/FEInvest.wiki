@@ -1,21 +1,68 @@
-### <<Serviço Usuário>>
+### <<Interface Usuário>>
 <p>+ Cadastrar o Usuário.
 
-### <<Serviço Usuário>>
+-> INPUT:
+
+<- OUTPUT:
+
+### <<Interface Usuário>>
 <p>+ Obter Ativos pelo Nome.
 
-### <<Serviço Investimento>>
+-> INPUT:
+
+<- OUTPUT:
+
+### <<Interface Investimento>>
 <p>+ Efetuar Investimento.
+
+-> INPUT:
+
+<- OUTPUT:
+
 <p>+ Gerar Lista de Investimentos.
+
+-> INPUT:
+
+<- OUTPUT:
+
 <p>+ Gerar Relatórios de Investimentos.
+
+-> INPUT:
+
+<- OUTPUT:
+
 <p>+ Gerar Comprovante de Investimentos.
+
+-> INPUT:
+
+<- OUTPUT:
+
 <p>+ Exibir Tipos de Investimentos.
 
-### <<Serviço Gerar Relatório>>
+-> INPUT:
+
+<- OUTPUT:
+
+
+### <<Interface Gerar Relatório>>
 <p>+ Gerar Relatório sobre os Ativos.
 
-### <<Serviço Validar Informações>>
+-> INPUT:
+
+<- OUTPUT:
+
+
+### <<Interface Validar Informações>>
 <p>+ Validar Informações do Usuário.
 
-### <<Serviço Solicitação de Informações>>
+-> INPUT:
+
+<- OUTPUT:
+
+
+### <<Interface Solicitação de Informações>>
 <p>+ Solicitar Informações sobre os Ativos para API.
+
+-> INPUT:
+
+<- OUTPUT:
