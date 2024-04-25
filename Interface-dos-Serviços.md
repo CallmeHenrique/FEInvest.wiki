@@ -1,29 +1,10 @@
 ### <<Interface Usuário>>
-<p>+ Cadastrar o Usuário.
-
--> INPUT:
-
-<- OUTPUT:
-
++ Cadastrar o Usuário.
 ### <<Interface Usuário>>
-<p>+ Obter Ativos pelo Nome.
-
--> INPUT:
-
-<- OUTPUT:
-
++ Obter Ativos pelo Nome.
 ### <<Interface Investimento>>
-<p>+ Efetuar Investimento.
-
--> INPUT:
-
-<- OUTPUT:
-
-<p>+ Gerar Lista de Investimentos.
-
--> INPUT:
-
-<- OUTPUT:
++ Efetuar Investimento.
++ Gerar Lista de Investimentos.
 
 <p>+ Gerar Relatórios de Investimentos.
 
