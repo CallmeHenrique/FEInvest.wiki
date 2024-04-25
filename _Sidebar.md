@@ -7,6 +7,11 @@
       2. [Estimativas](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Estimativas)↗️
       3. [Gestão de Riscos](https://github.com/CallmeHenrique/FEInvest/wiki/Gerenciamento-de-Riscos)🚫
       4. [Cronograma e Orçamento](https://github.com/CallmeHenrique/FEInvest/wiki/Cronograma,-Or%C3%A7amento-e-Quadro-Kanban)🕙
+   * **Fase de Design**
+      1. [Esquema de Mensagens](https://github.com/CallmeHenrique/FEInvest/wiki/Esquema-de-Mensagem-de-Serviços)🗯️
+      2. [Interfaces de Serviços](https://github.com/CallmeHenrique/FEInvest/wiki/Interface-dos-Serviços)
+      3. [Políticas e SLAs](https://github.com/CallmeHenrique/FEInvest/wiki/Políticas-e-SLAs)
+      4. [Diagramas UML](https://github.com/CallmeHenrique/FEInvest/wiki/Diagramas-UML-dos-Serviços)
    * [Fase de Análise](https://github.com/CallmeHenrique/FEInvest/wiki/Fase-de-An%C3%A1lise)🔢
 2. **Documentos**
    * **Processos**⚙️
