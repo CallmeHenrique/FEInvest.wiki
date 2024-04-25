@@ -12,3 +12,4 @@ Considerando essas correções teremos:
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/cf9cb69b-35fc-4d25-8952-0f9e81e04ca4)
 
 ## Quadro Kanban
+![Quadro Kanban](https://raw.githubusercontent.com/CallmeHenrique/FEInvest/main/Imagens/quadro-kanban.png)
