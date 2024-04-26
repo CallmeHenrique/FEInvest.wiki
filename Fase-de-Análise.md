@@ -74,7 +74,7 @@
 ### <<Serviço Validar informação>>
 - Validar Informações do Usuário.
 
-### <<Serviço Solicitação de Informações>>
+### <<Serviço Solicitar Informações>>
 - Solicitar informações sobre os Ativos para API;
 
 # Análise de Gaps
