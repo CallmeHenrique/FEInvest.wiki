@@ -29,7 +29,11 @@
 
 ## <<Serviço Gerar Relatório>>
 ### Política
+* **Segurança de Acesso** somente usuários autenticados
+* **Integridade de Dados** informados devem ser condizentes ao que foi gerado
 ### SLAs
+* **Desempenho** rápido no retorno das informações solicitadas
+* **Confiabilidade**
 
 ## <<Serviço Validar informação>>
 ### Política
