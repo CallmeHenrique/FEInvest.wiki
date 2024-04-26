@@ -1,46 +1,40 @@
-# SLAs
-
-## Cadastrar o Usuário
-* Segurança de Acesso
-* Integridade de dados
-* Disponibilidade
-
-## Obter Ativos pelo nome
-* Desempenho
-* Disponibilidade
-
-## Efetuar Investimento
-* Confiabilidade
-* Integridade de dados
-
-## Gerar lista de Investimento
-* Disponibilidade
-* Desempenho
-
-## Gerar relatório de Investimento
-* Disponibilidade
-* Desempenho
-
-## Gerar comprovante de Investimento
-* Disponibilidade
-* Desempenho
-
-## Exibir tipos de Investimento
-* Disponibilidade
-* Desempenho
-
-## Gerar relatórios sobre Ativos
-* Disponibilidade
-* Desempenho
-
-## Validar informações do Usuário
-* Integridade de dados
-* Segurança de Acesso
-
-## Solicitar informações sobre os Ativos para API
-* Disponibilidade
-* Desempenho
 
 
+## <<Serviço Usuário>>
+### Política
+* **Segurança de Acesso**
+* **Confiabilidade** nos dados sensíveis
+### SLAs
+* **Disponibilidade** no acesso ao aplicativo
+* **Desempenho** alto no tempo de resposta
 
+## <<Serviços Ativos>>
+### Política
+* **Segurança de Acesso** para somente usuários autenticados tenham acesso a informação
+* **Integridade de Dados** para garantir que as informações sejam consistentes
+### SLAs
+* **Desempenho** no tempo de resposta seja mínimo
+* **Disponibilidade** do serviço
+* **Confiabilidade** dos dados de pesquisa dos ativos
 
+## <<Serviço Investimentos>>
+### Política
+* **Segurança de Acesso** para somente usuários utilizarem desse serviço e criptografia e comunicação segura
+* **Integridade de Dados** transacionados
+* **Confiabilidade** dos dados transacionados para que haja um registro deles
+### SLAs
+* **Desempenho** no tempo de resposta para fazer um investimento e gerar lista dos relatórios
+* **Disponibilidade** do serviço 99% do tempo e notificações proativas em caso de interrupção
+* **Confiabilidade** do serviço com uma taxa de erro baixa e suporte ao cliente em caso de problemas de transações
+
+## <<Serviço Gerar Relatório>>
+### Política
+### SLAs
+
+## <<Serviço Validar informação>>
+### Política
+### SLAs
+
+## <<Serviço Solicitar Informações>>
+### Política
+### SLAs
