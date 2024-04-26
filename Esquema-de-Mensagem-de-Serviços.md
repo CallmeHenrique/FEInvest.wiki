@@ -8,5 +8,5 @@
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/854dc741-fbe7-4e77-80d8-ada976d3565a)
 
 ## Outros Serviços
-**Os Serviços Gerar Relatório, Validar informação, Solicitação de Informações, utilizam os Esquemas de Mensagem apresentados acima** 
+**Os Serviços Gerar Relatório, Validar informação, Solicitar Informação, utilizam os Esquemas de Mensagem apresentados acima** 
 
