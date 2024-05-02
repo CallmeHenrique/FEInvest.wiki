@@ -5,5 +5,7 @@
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/253f4e26-cd6c-403b-9be7-768ab0ce9c98)
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/df60a408-63e2-445f-98ea-3c2961b71f9a)
 
+**Obs: A diferença de R$ 560,00 entre as Estimativas e o Custo é por causa do arredondamento de 18,67 para 19 dias.**
+
 ## Quadro Kanban
 ![Quadro Kanban](https://raw.githubusercontent.com/CallmeHenrique/FEInvest/main/Imagens/quadro-kanban.png)
