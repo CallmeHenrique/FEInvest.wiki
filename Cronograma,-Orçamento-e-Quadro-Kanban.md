@@ -7,5 +7,5 @@
 
 **Obs: A diferença de R$ 560,00 entre as Estimativas e o Custo é por causa do arredondamento de 18,67 para 19 dias.**
 
-## Quadro Kanban - Primeira Sprint
+## Quadro Kanban - Sprint 1: Realizar Investimento e Consultar Investimento
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/56304ec7-3405-49ce-b0d9-8e45127eb594)
