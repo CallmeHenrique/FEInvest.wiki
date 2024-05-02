@@ -32,8 +32,9 @@
 * **Segurança de Acesso** somente usuários autenticados
 * **Integridade de Dados** informados devem ser condizentes ao que foi gerado
 ### SLAs
-* **Desempenho** rápido no retorno das informações solicitadas
-* **Confiabilidade**
+* **Desempenho** rápido no retorno das informações solicitadas, dentro do limite de 200ms
+* **Confiabilidade** dos relatórios gerados devem ser precisos e consistentes
+* **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações imediatas em caso de interrupção.
 
 ## <<Serviço Validar informação>>
 ### Política
@@ -41,4 +42,8 @@
 
 ## <<Serviço Solicitar Informações>>
 ### Política
+* **Segurança de Acesso** apenas usuários autenticados devem ter permissão para solicitar informações.
 ### SLAs
+* **Desempenho** rápido no retorno das informações solicitadas, dentro do limite de 200ms
+* **Confiabilidade** das informações solicitadas devem ser precisos e consistentes
+* **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações imediatas em caso de interrupção.
