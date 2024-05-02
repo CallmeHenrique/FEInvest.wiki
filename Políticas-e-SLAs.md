@@ -2,10 +2,10 @@
 
 ## <<Serviço Usuário>>
 ### Política
-* **Segurança de Acesso**
+* **Segurança de Acesso** para garantir que apenas usuários autenticados tenham acesso a plataforma
 * **Confiabilidade** nos dados sensíveis
 ### SLAs
-* **Disponibilidade** no acesso ao aplicativo
+* **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações imediatas em caso de interrupção.
 * **Desempenho** alto no tempo de resposta
 
 ## <<Serviços Ativos>>
