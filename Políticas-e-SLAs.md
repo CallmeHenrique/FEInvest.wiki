@@ -26,7 +26,7 @@
 
 ## <<Serviço Gerar Relatório>>
 ### Política
-* **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar.
+* **Segurança de Acesso** para garantir que apenas usuários autenticados possam visualizar os relatórios.
 * **Integridade de Dados** informados devem ser condizentes ao que foi gerado.
 * **Confiabilidade** dos relatórios gerados devem ser precisos e consistentes.
 ### SLAs
