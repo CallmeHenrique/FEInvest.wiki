@@ -10,26 +10,25 @@
 
 ## <<Serviços Ativos>>
 ### Política
-* **Segurança de Acesso** para somente usuários autenticados tenham acesso a informação
+* **Segurança de Acesso** para garantir que apenas usuários autenticados tenham acesso a informação
 * **Integridade de Dados** para garantir que as informações sejam consistentes
-### SLAs
-* **Desempenho** no tempo de resposta seja mínimo
-* **Disponibilidade** do serviço
 * **Confiabilidade** dos dados de pesquisa dos ativos
+### SLAs
+* **Desempenho** rápido no retorno das informações solicitadas, dentro do limite de 200ms
+* **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações imediatas em caso de interrupção.
 
 ## <<Serviço Investimentos>>
 ### Política
-* **Segurança de Acesso** para somente usuários utilizarem desse serviço e criptografia e comunicação segura
+* **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar este serviço, além de assegurar a encriptação e a comunicação segura
+* **Confiabilidade** do serviço com uma taxa de erro baixa e suporte ao cliente em caso de problemas de transações
 * **Integridade de Dados** transacionados
-* **Confiabilidade** dos dados transacionados para que haja um registro deles
 ### SLAs
 * **Desempenho** no tempo de resposta para fazer um investimento e gerar lista dos relatórios
 * **Disponibilidade** do serviço 99% do tempo e notificações proativas em caso de interrupção
-* **Confiabilidade** do serviço com uma taxa de erro baixa e suporte ao cliente em caso de problemas de transações
 
 ## <<Serviço Gerar Relatório>>
 ### Política
-* **Segurança de Acesso** somente usuários autenticados
+* **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar
 * **Integridade de Dados** informados devem ser condizentes ao que foi gerado
 ### SLAs
 * **Desempenho** rápido no retorno das informações solicitadas, dentro do limite de 200ms
