@@ -1,4 +1,19 @@
+**Formato: <Ação executada>: <Nome do Arquivo> - <Usuário que alterou> - <Horário alteração>**
+
 # Commits - Alterações de Arquivos
+
+## 2 de Maio de 2024
+- Adição de Arquivo: Arquivos Brutos/DiagramaUML.drawio - Henrique Costa - 20:37
+
+## 25 de Abril de 2024
+- Adição de Arquivo: Imagens/quadro-kanban.png - Aline Stolai - 20:33
+- Deleção de Arquivo: Imagens/quadro-kanban.png - Aline Stolai - 20:33
+- Adição de Arquivo: Imagens/quadro-kanban.png - Aline Stolai - 20:29
+- Adição de Arquivo: Arquivos Brutos/Servicos.drawio - Henrique Costa - 20:21
+
+## 18 de Abril de 2024
+- Adição de Arquivo: Imagens/To Be - Realizar Investimento v2.png - Henrique Costa - 19:06
+- Adição de Arquivo: Imagens/Cálculo Estimativas v2.2.png - Henrique Costa - 00:11
 
 ## 12 de Abril de 2024
 - Adição de Arquivo: Arquivos Brutos/ConsultarAtivos.drawio - Henrique Costa - 19:52
@@ -12,5 +27,33 @@
 
 ## 10 de Abril de 2024
 - Adição de Arquivo: Imagens/EstimativasCalculos.png - Henrique Costa - 21:40
+
+## 6 de Abril de 2024
+- Adição de Arquivo: Imagens/Estimativas.png - Henrique Costa - 13:00
+- Adição de Arquivo: Imagens/Pontos.png - Henrique Costa - 12:37
+- Adição de Arquivo: Arquivos Brutos/CasosDeUso v1.1.drawio - Henrique Costa - 12:08
+- Adição de Arquivo: Imagens/Casos de Uso v2.1.png - Henrique Costa - 12:07
+- Adição de Arquivo: Arquivos Brutos/CasosDeUso.drawio - Henrique Costa - 12:05
+- Renomeação de Arquivo: Casos de Uso.png to Casos de Uso v2.png - Henrique Costa - 12:05
+- Renomeação de Arquivo: Casossde Uso.png to Casos de Uso.png - Henrique Costa - 12:05
+- Renomeação de Arquivo: Casos de Uso.png to Casossde Uso.png - Henrique Costa - 12:04
+- Adição de Arquivo: Imagens/Casos de Uso.png - Henrique Costa - 12:04
+- Deleção de Arquivo: Imagens/Casos de Uso.png - Henrique Costa - 12:03
+- Deleção de Arquivo: Imagens/Caso de Uso.png - Henrique Costa - 12:03
+- Deleção de Arquivo: Arquivos Brutos/ConsultarAtivos.drawio - Henrique Costa - 11:56
+
+## 4 de Abril de 2024
+- Deleção de Arquivo: Arquivos Brutos/Casos de Uso.png - Henrique Costa - 20:16
+- Adição de Arquivo: Imagens/Casos de Uso.png - Henrique Costa - 20:16
+- Adição de Arquivo: Arquivos Brutos/Casos de Uso.png - Henrique Costa - 20:15
+- Deleção de Arquivo: Arquivos Brutos/Casos de Uso.png - Henrique Costa - 20:15
+- Adição de Arquivo: Arquivos Brutos/Casos de Uso.png - Henrique Costa - 20:15
+- Adição de Arquivo: Arquivos Brutos/AcessarSistema.drawio - Henrique Costa - 20:10
+- Adição de Arquivo: Imagens/To Be - Consultar Ativos.png - Henrique Costa - 20:08
+- Adição de Arquivo: Imagens/To Be - Realizar Investimentoo.png - Henrique Costa - 20:03
+- Deleção de Arquivo: Imagens/To Be - Realizar Investimento.png - Henrique Costa - 20:02
+- Adição de Arquivos: Imagens/To Be - Realizar Investimento.png, Imagens/To Be - Consultar Investimento.png, Imagens/To Be - Acessar Sistema.png - Henrique Costa - 20:00
+- Deleção de Arquivo: Imagens/To Be - Realizar Investimento.png - Henrique Costa - 19:49
+- Adição de Arquivo: Imagens/To Be - Realizar Investimento.png - Henrique Costa - 19:41
 
 # Revisions - Alterações de Páginas
