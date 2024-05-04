@@ -1,4 +1,4 @@
-**Formato: <Ação executada>: <Nome do Arquivo> - <Usuário que alterou> - <Horário alteração>**
+**Formato: < Ação executada >: < Nome do Arquivo > - < Usuário que alterou > - < Horário alteração >**
 
 # Commits - Alterações de Arquivos
 
@@ -55,5 +55,28 @@
 - Adição de Arquivos: Imagens/To Be - Realizar Investimento.png, Imagens/To Be - Consultar Investimento.png, Imagens/To Be - Acessar Sistema.png - Henrique Costa - 20:00
 - Deleção de Arquivo: Imagens/To Be - Realizar Investimento.png - Henrique Costa - 19:49
 - Adição de Arquivo: Imagens/To Be - Realizar Investimento.png - Henrique Costa - 19:41
+
+## 25 de Março de 2024
+- Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
+
+## 23 de Março de 2024
+- Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
+- Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
+- Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
+## 21 de Março de 2024
+## 16 de Março de 2024
+## 14 de Março de 2024
+## 10 de Março de 2024
+
+## 9 de Março de 2024
+- Adição de Arquivo: Imagens/Análise de Negócio.png - Pedro Henrique Barbieri - 12:04
+
+## 7 de Março de 2024
+- Adição de Arquivo: Imagens/Processo As Is.png - Henrique Costa - 20:35
+- Deleção de Arquivo: Imagens/Processo As Is.png - Henrique Costa - 20:34
+- Adição de Arquivo: Imagens/Processo As Is.png - Henrique Costa - 20:32
+
+## 24 de Fevereiro de 2024
+- Adição de Arquivo: Imagens/Página Principal Logo.png - Henrique Costa - 11:57
 
 # Revisions - Alterações de Páginas
