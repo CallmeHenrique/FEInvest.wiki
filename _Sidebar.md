@@ -4,7 +4,7 @@
    * [Análise de negócio](https://github.com/CallmeHenrique/FEInvest/wiki/An%C3%A1lise-de-Neg%C3%B3cio) 📝
 2. **Documentos**
    * [Processos As Is](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-As-Is) ⏪
-   * [Processo To Be](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-To-Be) ⏩
+   * [Processos To Be](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-To-Be) ⏩
    * [Controle de Alterações e Versão](https://github.com/CallmeHenrique/FEInvest/wiki/Controle-de-Altera%C3%A7%C3%B5es-e-Versionamento) 📜
    * [Requisitos Não Funcionais](https://github.com/CallmeHenrique/FEInvest/wiki/Requisitos-N%C3%A3o-Funcionais) 💬
 3. **Modelos**
@@ -17,6 +17,6 @@
    * [Cronograma e Orçamento](https://github.com/CallmeHenrique/FEInvest/wiki/Cronograma,-Or%C3%A7amento-e-Quadro-Kanban)🕙
 5. **Contratos**
    * [Esquema de Mensagens](https://github.com/CallmeHenrique/FEInvest/wiki/Esquema-de-Mensagem-de-Serviços)🗯️
-   * [Interfaces de Serviços](https://github.com/CallmeHenrique/FEInvest/wiki/Interface-dos-Serviços)
-   * [Políticas e SLAs](https://github.com/CallmeHenrique/FEInvest/wiki/Políticas-e-SLAs)
-   * [Diagramas UML](https://github.com/CallmeHenrique/FEInvest/wiki/Diagramas-UML-dos-Serviços)
+   * [Interfaces de Serviços](https://github.com/CallmeHenrique/FEInvest/wiki/Interface-dos-Serviços)🖥️
+   * [Políticas e SLAs](https://github.com/CallmeHenrique/FEInvest/wiki/Políticas-e-SLAs)⚖️
+   * [Diagramas UML](https://github.com/CallmeHenrique/FEInvest/wiki/Diagramas-UML-dos-Serviços)📊
