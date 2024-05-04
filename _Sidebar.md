@@ -15,7 +15,11 @@
    * [Estimativas](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Estimativas)↗️
    * [Gestão de Riscos](https://github.com/CallmeHenrique/FEInvest/wiki/Gerenciamento-de-Riscos)🚫
    * [Cronograma e Orçamento](https://github.com/CallmeHenrique/FEInvest/wiki/Cronograma,-Or%C3%A7amento-e-Quadro-Kanban)🕙
-5. **Contratos**
+5. **Serviços**
+   * [Operações Candidatas](https://github.com/CallmeHenrique/FEInvest/wiki/Operações-Candidatas)🛠️
+   * [Serviços Candidatos do Projeto](https://github.com/CallmeHenrique/FEInvest/wiki/Serviços-Candidatos-do-Projeto)📓
+   * [Análise de Gaps](https://github.com/CallmeHenrique/FEInvest/wiki/Análise-de-Gaps)🔀
+6. **Contratos**
    * [Esquema de Mensagens](https://github.com/CallmeHenrique/FEInvest/wiki/Esquema-de-Mensagem-de-Serviços)🗯️
    * [Interfaces de Serviços](https://github.com/CallmeHenrique/FEInvest/wiki/Interface-dos-Serviços)🖥️
    * [Políticas e SLAs](https://github.com/CallmeHenrique/FEInvest/wiki/Políticas-e-SLAs)⚖️
