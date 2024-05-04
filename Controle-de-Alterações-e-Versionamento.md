@@ -60,13 +60,29 @@
 - Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
 
 ## 23 de Março de 2024
-- Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
-- Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
-- Adição de Arquivo: Arquivos Brutos/ToBe1.drawio - Henrique Costa - 21:51
+- Adição de Arquivo: Arquivos Brutos/To Be.txt - Henrique Costa - 12:49
+- Adição de Arquivo: Arquivos Brutos/Link Canva - Análise de Negócio.txt - Henrique Costa - 10:14
+- Adição de Arquivo: Imagens/Análise de Negócio.png - Henrique Costa - 10:13
+- Adição de Arquivo: Imagens/Análise de Negócio_OLD.png - Henrique Costa - 10:10
+
 ## 21 de Março de 2024
+- Adição de Arquivo: Imagens/Caso de Uso.png - Pedro Henrique Barbieri - 19:46
+- Deleção de Arquivo: Imagens/Processo As Is - Based.jpg - Henrique Costa - 17:24
+- Atualização de Arquivo: Arquivos Brutos/As Is - Based.drawio - Henrique Costa - 17:22
+- Adição de Arquivo: Arquivos Brutos/As Is - Based.drawio - Henrique Costa - 17:10
+
 ## 16 de Março de 2024
+- Adição de Arquivo: Imagens/Caso de Uso.png - Pedro Henrique Barbieri - 12:12
+- Adição de Arquivo: Imagens/Processo To Be.png - Henrique Costa - 11:43
+
 ## 14 de Março de 2024
+- Adição de Arquivo: Imagens/Caso de Uso.png - Pedro Henrique Barbieri - 19:46
+- Adição de Arquivo: Imagens/Caso de Uso.png - Pedro Henrique Barbieri - 19:46
+
+
 ## 10 de Março de 2024
+- Deleção de Arquivo: .github/release.yml - Henrique Costa - 20:16
+- Adição de Arquivo: .github/release.yml - Henrique Costa - 20:15
 
 ## 9 de Março de 2024
 - Adição de Arquivo: Imagens/Análise de Negócio.png - Pedro Henrique Barbieri - 12:04
