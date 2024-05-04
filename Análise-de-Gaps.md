@@ -1,4 +1,3 @@
-# Análise de Gaps
 |Serviço Candidato|Operação Candidata|Cenários de Reuso|
 |-----------------|------------------|-----------------|
 |Usuário|Validar Informações do Usuário|Operação não existente|
