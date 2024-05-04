@@ -76,9 +76,11 @@
 - Adição de Arquivo: Imagens/Processo To Be.png - Henrique Costa - 11:43
 
 ## 14 de Março de 2024
-- Adição de Arquivo: Imagens/Caso de Uso.png - Pedro Henrique Barbieri - 19:46
-- Adição de Arquivo: Imagens/Caso de Uso.png - Pedro Henrique Barbieri - 19:46
-
+- Deleção de Arquivo: Imagens/Caso de Uso.drawio.png - Pedro Henrique Barbieri - 22:08
+- Adição de Arquivo: Imagens/Caso de Uso.drawio.png - Pedro Henrique Barbieri - 20:49
+- Adição de Arquivo: Imagens/To-Be.drawio.png - Pedro Henrique Barbieri - 20:32
+- Deleção de Arquivo: To-Be.drawio.png - Pedro Henrique Barbieri - 20:32
+- Adição de Arquivo: To-Be.drawio.png - Pedro Henrique Barbieri - 20:31
 
 ## 10 de Março de 2024
 - Deleção de Arquivo: .github/release.yml - Henrique Costa - 20:16
