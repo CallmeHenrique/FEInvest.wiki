@@ -8,7 +8,7 @@
 
 ## <<Serviços Ativos>>
 ### Política
-* **Segurança de Acesso** para garantir que apenas usuários autenticados tenham acesso a informação.
+* **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar este serviço.
 * **Integridade de Dados** para garantir que as informações sejam consistentes.
 * **Confiabilidade** dos dados de pesquisa dos ativos.
 ### SLAs
@@ -22,11 +22,11 @@
 * **Integridade de Dados** transacionados.
 ### SLAs
 * **Desempenho** no tempo de resposta para fazer um investimento e gerar lista dos relatórios.
-* **Disponibilidade** do serviço 99% do tempo e notificações proativas em caso de interrupção.
+* **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações proativas em caso de interrupção.
 
 ## <<Serviço Gerar Relatório>>
 ### Política
-* **Segurança de Acesso** para garantir que apenas usuários autenticados possam visualizar os relatórios.
+* **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar este serviço
 * **Integridade de Dados** informados devem ser condizentes ao que foi gerado.
 * **Confiabilidade** dos relatórios gerados devem ser precisos e consistentes.
 ### SLAs
@@ -35,7 +35,7 @@
 
 ## <<Serviço Validar informação>>
 ### Política
-* **Segurança de Acesso** para garantir que apenas usuários autenticados tenham acesso a plataforma.
+* **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar este serviço.
 * **Confiabilidade** nos dados sensíveis.
 ### SLAs
 * **Desempenho** alto no tempo de resposta a solicitação.
@@ -43,7 +43,7 @@
 
 ## <<Serviço Solicitar Informações>>
 ### Política
-* **Segurança de Acesso** apenas usuários autenticados devem ter permissão para solicitar informações.
+* **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar este serviço.
 * **Confiabilidade** das informações solicitadas devem ser precisos e consistentes.
 ### SLAs
 * **Desempenho** rápido no retorno das informações solicitadas, dentro do limite de 200ms
