@@ -11,7 +11,8 @@
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/116e8ce5-9147-4b30-9a6a-e822f89776ef)
 
 ## <<Serviço Validar Informação>>
-![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/45a363ab-914f-4ead-afe4-68c3b7d5a6bc)
+![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/79a3ddb6-ae0b-463c-9990-97527a0ff6e5)
 
 ## <<Serviço Solicitar Informação>>
+![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/f4bf51ff-6d17-4868-9eec-e115855786cc)
 
