@@ -8,7 +8,7 @@
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/854dc741-fbe7-4e77-80d8-ada976d3565a)
 
 ## <<Serviço Gerar Relatório>>
-![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/358787b3-1447-42e9-8ecb-e1445d2366dd)
+![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/066509bd-1145-4594-a591-b3805001ed62)
 
 ## <<Serviço Validar Informação>>
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/6c2c7046-1d0b-406a-b167-6a4541167b76)
