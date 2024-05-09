@@ -4,7 +4,7 @@
 * **Integridade de Dados** para garantir que as informações sejam consistentes.
 ### SLAs
 * **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações imediatas em caso de interrupção.
-* **Desempenho** alto no tempo de resposta.
+* **Desempenho** alto no tempo de resposta, dentro do limite de 200ms.
 
 ## <<Serviços Ativos>>
 ### Política
@@ -21,7 +21,7 @@
 * **Confiabilidade** do serviço com uma taxa de erro baixa e suporte ao cliente em caso de problemas de transações.
 * **Integridade de Dados** transacionados.
 ### SLAs
-* **Desempenho** no tempo de resposta para fazer um investimento e gerar lista dos relatórios.
+* **Desempenho** no tempo de resposta para fazer um investimento e gerar lista dos relatórios, dentro do limite de 200ms.
 * **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações proativas em caso de interrupção.
 
 ## <<Serviço Gerar Relatório>>
@@ -38,7 +38,7 @@
 * **Segurança de Acesso** para garantir que apenas usuários autenticados possam acessar este serviço.
 * **Confiabilidade** nos dados sensíveis.
 ### SLAs
-* **Desempenho** alto no tempo de resposta a solicitação.
+* **Desempenho** alto no tempo de resposta a solicitação, dentro do limite de 200ms.
 * **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações imediatas em caso de interrupção.
 
 ## <<Serviço Solicitar Informações>>
