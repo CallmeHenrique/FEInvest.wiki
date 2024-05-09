@@ -6,3 +6,7 @@
 
 ## Serviço Investimentos
 ![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/50b42e87-e571-4435-987d-be9bfd6967bc)
+
+## Serviço Gerar Relatório
+![image](https://github.com/CallmeHenrique/FEInvest/assets/86430925/4eb8ce96-bde3-4427-a234-e4db146d2f7d)
+
