@@ -96,5 +96,3 @@
 
 ## 24 de Fevereiro de 2024
 - Adição de Arquivo: Imagens/Página Principal Logo.png - Henrique Costa - 11:57
-
-# Revisions - Alterações de Páginas
