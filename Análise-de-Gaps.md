@@ -9,7 +9,7 @@
 |Investimentos|Gerar comprovante de Investimento|Operação não existente|
 |Investimentos|Exibir histórico de Investimentos|Operação não existente|
 |Ativos|Exibir Ativos|Operação não existente|
-|Ativos|Solicitar informações sobre os Ativos para API|Operação realizada parcialmente por um serviço|
+|Ativos|Solicitar informações sobre os Ativos para API|Operação não existente|
 |Ativos|Gerar relatório sobre os Ativos|Operação não existente|
 
 * Operação não existente - Será necessário desenvolver o componente do serviço;
