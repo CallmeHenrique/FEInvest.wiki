@@ -27,3 +27,9 @@
 ## Métricas do Negócio
 ### Qualidade
 * O número de reclamações do mal funcionamento/indisponibilidade do serviço é baixa (menos de 3 reclamações por mês) ou nula (nenhuma reclamação).
+### Facilidade no investimento
+* Fazer investimentos através do aplicativo demonstra uma agilidade maior comparado ao meio tradicional.
+### Aumento no conhecimento sobre investimento dos usuários
+* Com uma grande quantidade de usuários utilizando o aplicativo, a disseminação e propagação do conhecimento na área de investimentos aumenta.
+### Presença no setor de investimentos
+* Aumento da credibilidade da empresa faz com que haja uma presença internacional no setor de investimento.
