@@ -21,5 +21,5 @@
 
 ### Ações Corretivas
 * Desempenho - Disponibilizar um banco de dados NoSQL para que as requisições voltem temporariamente a serem feitas em no máximo 200 ms até que seja analisado o motivo do atraso no tempo de resposta.
-* Disponibilidade - 
+* Disponibilidade - Analisar o motivo da indisponibilidade e reabilitar o serviço em pelo menos 1 hora após o conhecimento do mesmo.
 * Perda de informação - Verificar o motivo do relatório estar com campos vazios e ajustar a busca de informações no banco de dados.
