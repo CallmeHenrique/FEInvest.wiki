@@ -2,6 +2,7 @@
 1. **Negócio**
    * [Definições do Projeto](https://github.com/CallmeHenrique/FEInvest/wiki/Defini%C3%A7%C3%B5es-do-Projeto) ✏️
    * [Análise de negócio](https://github.com/CallmeHenrique/FEInvest/wiki/An%C3%A1lise-de-Neg%C3%B3cio) 📝
+   * [Métricas](https://github.com/CallmeHenrique/FEInvest/wiki/M%C3%A9tricas-do-Neg%C3%B3cio)
 2. **Modelos**
    * [Processos As Is](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-As-Is) ⏪
    * [Processos To Be](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-To-Be) ⏩
