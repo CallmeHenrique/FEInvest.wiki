@@ -32,6 +32,7 @@
 ### SLAs
 * **Desempenho** rápido no retorno das informações solicitadas, dentro do limite de 200ms.
 * **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações imediatas em caso de interrupção.
+* Não pode haver **perda de informação** nos relatórios, todos os campos devem estar preenchidos com as devidas informações.
 
 ## <<Serviço Validar informação>>
 ### Política
