@@ -18,6 +18,7 @@
    * [Operações Candidatas](https://github.com/CallmeHenrique/FEInvest/wiki/Operações-Candidatas)🛠️
    * [Serviços Candidatos do Projeto](https://github.com/CallmeHenrique/FEInvest/wiki/Serviços-Candidatos-do-Projeto)📓
    * [Análise de Gaps](https://github.com/CallmeHenrique/FEInvest/wiki/Análise-de-Gaps)🔀
+   * [Gerenciamento](https://github.com/CallmeHenrique/FEInvest/wiki/Gerenciamento-de-Servi%C3%A7os)🛠
 5. **Contratos**
    * [Esquema de Mensagens](https://github.com/CallmeHenrique/FEInvest/wiki/Esquema-de-Mensagem-de-Serviços)🗯️
    * [Interfaces de Serviços](https://github.com/CallmeHenrique/FEInvest/wiki/Interface-dos-Serviços)🖥️
