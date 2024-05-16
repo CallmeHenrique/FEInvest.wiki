@@ -5,9 +5,9 @@
 2. **Modelos**
    * [Processos As Is](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-As-Is) ⏪
    * [Processos To Be](https://github.com/CallmeHenrique/FEInvest/wiki/Processo-To-Be) ⏩
-   * [Requisitos Não Funcionais](https://github.com/CallmeHenrique/FEInvest/wiki/Requisitos-N%C3%A3o-Funcionais) 💬
    * [Casos de Uso](https://github.com/CallmeHenrique/FEInvest/wiki/Casos-de-Uso) 💼
    * [Especificações dos Casos de Uso](https://github.com/CallmeHenrique/FEInvest/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso) 📅
+   * [Requisitos Não Funcionais](https://github.com/CallmeHenrique/FEInvest/wiki/Requisitos-N%C3%A3o-Funcionais) 💬
 3. **Gestão de Projeto**
    * [Controle de Alterações e Versão](https://github.com/CallmeHenrique/FEInvest/wiki/Controle-de-Altera%C3%A7%C3%B5es-e-Versionamento) 📜
    * [Escopo](https://github.com/CallmeHenrique/FEInvest/wiki/Plano-de-Projeto:-Escopo)🧾
