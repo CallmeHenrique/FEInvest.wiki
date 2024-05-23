@@ -21,7 +21,7 @@
 * **Confiabilidade** do serviço com uma taxa de erro baixa e suporte ao cliente em caso de problemas de transações.
 * **Integridade de Dados** transacionados.
 ### SLAs
-* **Desempenho** no tempo de resposta para fazer um investimento e gerar lista dos relatórios, dentro do limite de 200ms.
+* **Desempenho** no tempo de resposta para fazer um investimento e gerar lista dos relatórios, dentro do limite de 500ms.
 * **Disponibilidade** do serviço deve estar disponível 99% do tempo, com notificações proativas em caso de interrupção.
 
 ## <<Serviço Gerar Relatório>>
